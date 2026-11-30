@@ -463,10 +463,6 @@ img,svg{display:block;max-width:100%}
 .shot--half{grid-column:auto}
 .shot--tall{grid-column:auto;justify-self:center;width:fit-content;max-width:100%}
 .shot--tall img{max-height:560px;width:auto;max-width:100%}
-.shot-cap{
-  display:block;padding:8px 10px;background:var(--white);border-top:1px solid var(--line);
-  font-size:11.8px;font-weight:500;color:var(--muted);letter-spacing:-0.01em;line-height:1.5;
-}
 .pd-out .pd-note{margin-top:14px}
 
 /* ---------- v2: lightbox ---------- */
@@ -474,8 +470,7 @@ img,svg{display:block;max-width:100%}
 .lb[hidden]{display:none}
 .lb.is-open{opacity:1}
 .lb-bar{display:flex;align-items:center;gap:14px;padding:12px clamp(14px,3vw,22px);color:#F3F4F6}
-.lb-cap{flex:1;min-width:0;font-size:13px;font-weight:500;letter-spacing:-0.01em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.lb-count{font-size:12px;color:#9AA3AF;font-variant-numeric:tabular-nums}
+.lb-count{margin-right:auto;font-size:12px;color:#9AA3AF;font-variant-numeric:tabular-nums}
 .lb-btn{
   width:38px;height:38px;flex:0 0 auto;border-radius:50%;display:grid;place-items:center;
   color:#F3F4F6;border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.06);
@@ -1045,29 +1040,23 @@ img,svg{display:block;max-width:100%}
             <div class="pd-block pd-out">
               <h4>주요 화면 · 산출물</h4>
               <div class="pd-gallery">
-            <button class="shot shot--half" type="button" data-shot data-full="images/et-01-service.png" data-cap="헬스케어서비스 소개">
+            <button class="shot shot--half" type="button" data-shot data-full="images/et-01-service.png" data-alt="헬스케어서비스 소개">
               <img src="images/et-01-service.png" alt="헬스케어서비스 소개" width="1107" height="865" loading="lazy" decoding="async">
-              <span class="shot-cap">헬스케어서비스 소개</span>
             </button>
-            <button class="shot shot--half" type="button" data-shot data-full="images/et-02-apply.png" data-cap="헬스케어서비스 신청">
+            <button class="shot shot--half" type="button" data-shot data-full="images/et-02-apply.png" data-alt="헬스케어서비스 신청">
               <img src="images/et-02-apply.png" alt="헬스케어서비스 신청" width="1108" height="865" loading="lazy" decoding="async">
-              <span class="shot-cap">헬스케어서비스 신청</span>
             </button>
-            <button class="shot shot--half" type="button" data-shot data-full="images/et-03-content.png" data-cap="콘텐츠 신청">
+            <button class="shot shot--half" type="button" data-shot data-full="images/et-03-content.png" data-alt="콘텐츠 신청">
               <img src="images/et-03-content.png" alt="콘텐츠 신청" width="1108" height="865" loading="lazy" decoding="async">
-              <span class="shot-cap">콘텐츠 신청</span>
             </button>
-            <button class="shot shot--half" type="button" data-shot data-full="images/et-04-member.png" data-cap="제휴사회원 등록정보">
+            <button class="shot shot--half" type="button" data-shot data-full="images/et-04-member.png" data-alt="제휴사회원 등록정보">
               <img src="images/et-04-member.png" alt="제휴사회원 등록정보" width="1106" height="864" loading="lazy" decoding="async">
-              <span class="shot-cap">제휴사회원 등록정보</span>
             </button>
-            <button class="shot shot--half" type="button" data-shot data-full="images/et-05-member-list.png" data-cap="제휴사회원 목록">
+            <button class="shot shot--half" type="button" data-shot data-full="images/et-05-member-list.png" data-alt="제휴사회원 목록">
               <img src="images/et-05-member-list.png" alt="제휴사회원 목록" width="1106" height="864" loading="lazy" decoding="async">
-              <span class="shot-cap">제휴사회원 목록</span>
             </button>
-            <button class="shot shot--half" type="button" data-shot data-full="images/et-06-billing.png" data-cap="폐기지·수납 관리">
+            <button class="shot shot--half" type="button" data-shot data-full="images/et-06-billing.png" data-alt="폐기지·수납 관리">
               <img src="images/et-06-billing.png" alt="폐기지·수납 관리" width="1107" height="864" loading="lazy" decoding="async">
-              <span class="shot-cap">폐기지·수납 관리</span>
             </button>
               </div>
               <p class="pd-note">화면설계서(SB) 기준 주요 화면 6장. 고객사 로고·개인정보는 원본과 같이 가림 처리했습니다.</p>
@@ -1108,33 +1097,26 @@ img,svg{display:block;max-width:100%}
             <div class="pd-block pd-out">
               <h4>주요 화면 · 산출물</h4>
               <div class="pd-gallery">
-            <button class="shot shot--tall" type="button" data-shot data-full="images/hw-01-reserve.png" data-cap="예약신청 (모바일)">
+            <button class="shot shot--tall" type="button" data-shot data-full="images/hw-01-reserve.png" data-alt="예약신청 (모바일)">
               <img src="images/hw-01-reserve.png" alt="예약신청 (모바일)" width="360" height="780" loading="lazy" decoding="async">
-              <span class="shot-cap">예약신청 (모바일)</span>
             </button>
-            <button class="shot shot--tall" type="button" data-shot data-full="images/hw-02-reserve-done.png" data-cap="예약안내 (모바일)">
+            <button class="shot shot--tall" type="button" data-shot data-full="images/hw-02-reserve-done.png" data-alt="예약안내 (모바일)">
               <img src="images/hw-02-reserve-done.png" alt="예약안내 (모바일)" width="360" height="780" loading="lazy" decoding="async">
-              <span class="shot-cap">예약안내 (모바일)</span>
             </button>
-            <button class="shot shot--wide" type="button" data-shot data-full="images/hw-03-list.png" data-cap="상담 대기·예약 목록">
+            <button class="shot shot--wide" type="button" data-shot data-full="images/hw-03-list.png" data-alt="상담 대기·예약 목록">
               <img src="images/hw-03-list.png" alt="상담 대기·예약 목록" width="1245" height="496" loading="lazy" decoding="async">
-              <span class="shot-cap">상담 대기·예약 목록</span>
             </button>
-            <button class="shot shot--half" type="button" data-shot data-full="images/hw-04-verify.png" data-cap="2차 본인인증 · 증빙서류 확인">
+            <button class="shot shot--half" type="button" data-shot data-full="images/hw-04-verify.png" data-alt="2차 본인인증 · 증빙서류 확인">
               <img src="images/hw-04-verify.png" alt="2차 본인인증 · 증빙서류 확인" width="747" height="876" loading="lazy" decoding="async">
-              <span class="shot-cap">2차 본인인증 · 증빙서류 확인</span>
             </button>
-            <button class="shot shot--wide" type="button" data-shot data-full="images/hw-05-room.png" data-cap="화상상담실 · 디바이스 설정">
+            <button class="shot shot--wide" type="button" data-shot data-full="images/hw-05-room.png" data-alt="화상상담실 · 디바이스 설정">
               <img src="images/hw-05-room.png" alt="화상상담실 · 디바이스 설정" width="1256" height="614" loading="lazy" decoding="async">
-              <span class="shot-cap">화상상담실 · 디바이스 설정</span>
             </button>
-            <button class="shot shot--tall" type="button" data-shot data-full="images/hw-06-mobile-room.png" data-cap="모바일 화상상담실">
+            <button class="shot shot--tall" type="button" data-shot data-full="images/hw-06-mobile-room.png" data-alt="모바일 화상상담실">
               <img src="images/hw-06-mobile-room.png" alt="모바일 화상상담실" width="600" height="1101" loading="lazy" decoding="async">
-              <span class="shot-cap">모바일 화상상담실</span>
             </button>
-            <button class="shot shot--half" type="button" data-shot data-full="images/hw-07-docs.png" data-cap="첨부서류 검토">
+            <button class="shot shot--half" type="button" data-shot data-full="images/hw-07-docs.png" data-alt="첨부서류 검토">
               <img src="images/hw-07-docs.png" alt="첨부서류 검토" width="746" height="876" loading="lazy" decoding="async">
-              <span class="shot-cap">첨부서류 검토</span>
             </button>
               </div>
               <p class="pd-note">고객·상담사 화면 7장. 고객명·계약 정보는 원본과 같이 가림 처리했습니다.</p>
@@ -1174,21 +1156,17 @@ img,svg{display:block;max-width:100%}
             <div class="pd-block pd-out">
               <h4>주요 화면 · 산출물</h4>
               <div class="pd-gallery">
-            <button class="shot shot--wide" type="button" data-shot data-full="images/lms-01-workspace.png" data-cap="워크스페이스 관리">
+            <button class="shot shot--wide" type="button" data-shot data-full="images/lms-01-workspace.png" data-alt="워크스페이스 관리">
               <img src="images/lms-01-workspace.png" alt="워크스페이스 관리" width="1219" height="510" loading="lazy" decoding="async">
-              <span class="shot-cap">워크스페이스 관리</span>
             </button>
-            <button class="shot shot--wide" type="button" data-shot data-full="images/lms-02-category.png" data-cap="카테고리 관리">
+            <button class="shot shot--wide" type="button" data-shot data-full="images/lms-02-category.png" data-alt="카테고리 관리">
               <img src="images/lms-02-category.png" alt="카테고리 관리" width="1219" height="510" loading="lazy" decoding="async">
-              <span class="shot-cap">카테고리 관리</span>
             </button>
-            <button class="shot shot--wide" type="button" data-shot data-full="images/lms-03-course.png" data-cap="과정 관리">
+            <button class="shot shot--wide" type="button" data-shot data-full="images/lms-03-course.png" data-alt="과정 관리">
               <img src="images/lms-03-course.png" alt="과정 관리" width="1219" height="510" loading="lazy" decoding="async">
-              <span class="shot-cap">과정 관리</span>
             </button>
-            <button class="shot shot--wide" type="button" data-shot data-full="images/lms-04-learnlog.png" data-cap="교육생 학습로그">
+            <button class="shot shot--wide" type="button" data-shot data-full="images/lms-04-learnlog.png" data-alt="교육생 학습로그">
               <img src="images/lms-04-learnlog.png" alt="교육생 학습로그" width="1219" height="510" loading="lazy" decoding="async">
-              <span class="shot-cap">교육생 학습로그</span>
             </button>
               </div>
               <p class="pd-note">관리자 화면 4장(워크스페이스·카테고리·과정·학습로그). 고객사 로고는 원본과 같이 가림 처리했습니다.</p>
@@ -1227,13 +1205,11 @@ img,svg{display:block;max-width:100%}
             <div class="pd-block pd-out">
               <h4>주요 화면 · 산출물</h4>
               <div class="pd-gallery">
-            <button class="shot shot--wide" type="button" data-shot data-full="images/cn-01-pg-sb.png" data-cap="PG 수기결제 앱 — 화면설계서 24장">
+            <button class="shot shot--wide" type="button" data-shot data-full="images/cn-01-pg-sb.png" data-alt="PG 수기결제 앱 — 화면설계서 24장">
               <img src="images/cn-01-pg-sb.png" alt="PG 수기결제 앱 — 화면설계서 24장" width="2456" height="1113" loading="lazy" decoding="async">
-              <span class="shot-cap">PG 수기결제 앱 — 화면설계서 24장</span>
             </button>
-            <button class="shot shot--wide" type="button" data-shot data-full="images/cn-02-fuel-sb.png" data-cap="주유소결제시스템 — 화면설계서 40장">
+            <button class="shot shot--wide" type="button" data-shot data-full="images/cn-02-fuel-sb.png" data-alt="주유소결제시스템 — 화면설계서 40장">
               <img src="images/cn-02-fuel-sb.png" alt="주유소결제시스템 — 화면설계서 40장" width="2344" height="1048" loading="lazy" decoding="async">
-              <span class="shot-cap">주유소결제시스템 — 화면설계서 40장</span>
             </button>
               </div>
               <p class="pd-note">스토리보드 모아보기. 앱·시스템 화면설계서 전체 장표입니다.</p>
@@ -1273,13 +1249,11 @@ img,svg{display:block;max-width:100%}
             <div class="pd-block pd-out">
               <h4>주요 화면 · 산출물</h4>
               <div class="pd-gallery">
-            <button class="shot shot--wide" type="button" data-shot data-full="images/cn-03-hospital.png" data-cap="스마트병원정보시스템 — 화면설계서">
+            <button class="shot shot--wide" type="button" data-shot data-full="images/cn-03-hospital.png" data-alt="스마트병원정보시스템 — 화면설계서">
               <img src="images/cn-03-hospital.png" alt="스마트병원정보시스템 — 화면설계서" width="2454" height="1112" loading="lazy" decoding="async">
-              <span class="shot-cap">스마트병원정보시스템 — 화면설계서</span>
             </button>
-            <button class="shot shot--wide" type="button" data-shot data-full="images/cn-04-wine.png" data-cap="온라인 와인 플랫폼 — 화면설계서">
+            <button class="shot shot--wide" type="button" data-shot data-full="images/cn-04-wine.png" data-alt="온라인 와인 플랫폼 — 화면설계서">
               <img src="images/cn-04-wine.png" alt="온라인 와인 플랫폼 — 화면설계서" width="2445" height="1108" loading="lazy" decoding="async">
-              <span class="shot-cap">온라인 와인 플랫폼 — 화면설계서</span>
             </button>
               </div>
               <p class="pd-note">사업기획 단계 산출물. 서비스 구조를 정리한 화면설계서 장표입니다.</p>
@@ -1530,7 +1504,6 @@ img,svg{display:block;max-width:100%}
 <!-- ================= LIGHTBOX (v2) ================= -->
 <div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="이미지 확대 보기">
   <div class="lb-bar">
-    <p class="lb-cap" id="lbCap"></p>
     <span class="lb-count" id="lbCount"></span>
     <button class="lb-btn" type="button" id="lbZoom" aria-label="확대/원래대로">
       <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6M11 8v6M8 11h6"/></svg>
@@ -1558,7 +1531,6 @@ img,svg{display:block;max-width:100%}
   if (!lb) return;
   var stage = document.getElementById('lbStage');
   var img = document.getElementById('lbImg');
-  var capEl = document.getElementById('lbCap');
   var countEl = document.getElementById('lbCount');
   var prevBtn = document.getElementById('lbPrev');
   var nextBtn = document.getElementById('lbNext');
@@ -1590,8 +1562,7 @@ img,svg{display:block;max-width:100%}
     var s = shots[idx];
     reset();
     img.src = s.getAttribute('data-full');
-    img.alt = s.getAttribute('data-cap') || '';
-    capEl.textContent = s.getAttribute('data-cap') || '';
+    img.alt = s.getAttribute('data-alt') || '';
     countEl.textContent = (idx + 1) + ' / ' + shots.length;
     var many = shots.length > 1;
     prevBtn.hidden = !many;
