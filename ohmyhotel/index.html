@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>양한울 | 서비스 기획자 · 화면·데이터 통합 명세와 결제·권한 설계</title>
-<meta name="description" content="화면과 데이터를 함께 설계하고, 결제·인증 정책과 권한 구조를 문서로 정리해 온 서비스 기획자 양한울의 포트폴리오입니다. 화상 플랫폼 구축 3건·개선 2건, 주유소결제시스템·수기결제 앱, 교보다솜케어 권한 설계, AI 활용 문서 검증 사례를 담았습니다.">
+<meta name="description" content="화면과 데이터를 함께 설계하고, 결제·인증 정책과 권한 구조를 문서로 정리해 온 서비스 기획자 양한울의 포트폴리오입니다. 화상 플랫폼 신규 구축 2건·차세대 통합 플랫폼 기획 1건·개선 2건, 주유소결제시스템·수기결제 앱, 교보다솜케어 권한 설계, AI 활용 문서 검증 사례를 담았습니다.">
 <meta name="author" content="양한울">
 <meta property="og:title" content="양한울 | 서비스 기획자">
 <meta property="og:description" content="화면·데이터 통합 명세와 결제·권한 정책, AI 활용 문서 검증을 해 온 서비스 기획자.">
@@ -638,6 +638,17 @@ img,svg{display:block;max-width:100%}
 }
 .pc-field.is-pay{color:#fff;background:var(--ink);border-color:var(--ink)}
 .pc-kpi{margin-top:14px;font-size:12.8px;color:var(--ink)}
+.pc-kpi--hero{display:flex;gap:10px;margin-top:14px;font-size:inherit;color:var(--ink)}
+.pc-kpi--hero::before{display:none}
+.pc-kpi--hero span{flex:1;display:flex;align-items:baseline;gap:8px;padding:10px 14px;border:1px solid var(--line);border-radius:12px;background:var(--bg)}
+.pc-kpi--hero b{font-size:20px;font-weight:800;letter-spacing:-0.03em;line-height:1.2}
+.pc-kpi--hero em{font-style:normal;font-size:12px;font-weight:600;color:var(--muted)}
+@media (max-width:560px){
+  .pc-kpi--hero{flex-direction:column;gap:8px}
+  .pc-kpi--hero span{width:100%;padding:10px 14px}
+  .pc-kpi--hero b{font-size:19px}
+  .pc-kpi--hero em{white-space:nowrap}
+}
 .proj-note{margin-top:clamp(20px,2.6vw,28px);font-size:13px;color:var(--muted);line-height:1.75}
 
 /* modal detail: 판단 블록 */
@@ -687,7 +698,7 @@ img,svg{display:block;max-width:100%}
         </h2>
 
         <div class="hero-leads" data-reveal>
-          <p class="hero-lead">화상 플랫폼 구축 3건·개선 2건과 주유소결제시스템, 케어 플랫폼에서 화면 설계에 입출력 값과 상태 전이를 함께 정의하고, 어드민·외부 API·권한 구조를 정책으로 정리해 왔습니다. 요구사항과 목업, 반복 문의 정리에는 AI를 활용하되, 판단이 필요한 기준은 원본과 대조해 직접 확정합니다.</p>
+          <p class="hero-lead">화상 플랫폼 신규 구축 2건·차세대 통합 플랫폼 기획 1건·개선 2건과 주유소결제시스템, 케어 플랫폼에서 화면 설계에 입출력 값과 상태 전이를 함께 정의하고, 어드민·외부 API·권한 구조를 정책으로 정리해 왔습니다. 요구사항과 목업, 반복 문의 정리에는 AI를 활용하되, 판단이 필요한 기준은 원본과 대조해 직접 확정합니다.</p>
         </div>
 
         <dl class="hero-meta" data-reveal>
@@ -731,7 +742,7 @@ img,svg{display:block;max-width:100%}
             <div class="ach-top"><span class="ach-no">03</span><h3>AI 활용 문서 검증</h3></div>
             <p class="ach-where">요구사항 · 명세 · VOC</p>
             <ul>
-              <li><b>요구사항·목업 초안</b>을 AI로 도출하고, 정책과 권한은 원본 대조로 확정</li><li>현장·사업부 메신저 <b>문의 2년 6개월치 · Jira 이슈 147건</b> 분석 → 가이드라인 및 정책 420건, 검색형 HTML 운영 가이드 제작</li>
+              <li><b>요구사항·목업 초안</b>을 AI로 도출하고, 정책과 권한은 원본 대조로 확정</li><li>현장·사업부 메신저 <b>문의 2년 6개월치 · Jira 이슈 147건</b> 분석 → <b>가이드라인·정책 420건</b> 정리, 검색형 HTML 운영 가이드 제작</li>
             </ul>
           </article>
         </div>
@@ -741,12 +752,12 @@ img,svg{display:block;max-width:100%}
     <div class="container">
       <div class="proof" data-reveal>
         <div>
-          <strong>구축 3건 · 개선 2건</strong>
+          <strong>구축 2건 · 차세대 1건 · 개선 2건</strong>
           <span>화상 플랫폼을 기획부터 운영 이관까지</span>
         </div>
         <div>
-          <strong>Jira 147건 → 정책 420건</strong>
-          <span>현장·사업부 메신저 문의 2년 6개월치를 분석해 가이드로 전환</span>
+          <strong>가이드라인·정책 420건</strong>
+          <span>메신저 2년 6개월·Jira 147건 분석 → 검색형 HTML 운영 가이드</span>
         </div>
         <div>
           <strong>권한별 화면 분리</strong>
@@ -790,7 +801,7 @@ img,svg{display:block;max-width:100%}
           <span class="num">03</span>
           <h3>AI로 초안, 기준은 직접 확정</h3>
           <p>요구사항·목업·VOC 유형화는 AI로 빠르게 도출하고, 정책과 권한, 처리 기준은 원본과 대조해 직접 확정합니다. 검토 항목을 문서로 남겨 다음 기획에서도 같은 기준으로 활용합니다.</p>
-          <p class="ev">관련 업무 · <b>요구사항 초안</b> · 화면 목업 · Jira 이슈 147건·정책 420건</p>
+          <p class="ev">관련 업무 · <b>요구사항 초안</b> · 화면 목업 · Jira 147건 → 가이드라인·정책 420건</p>
         </article>
       </div>
     </div>
@@ -819,7 +830,7 @@ img,svg{display:block;max-width:100%}
             <h3><span class="co">㈜웅진씽크빅</span><span class="role">서비스기획팀</span></h3>
             <p class="tl-dept">유아·키즈·초등 스마트러닝 교육기업 · 화상서비스 파트</p>
             <ul class="tl-list">
-              <li>화상 플랫폼 구축 3건·개선 2건 기획, 상시 운영·장애 대응·정기 배포·검수</li>
+              <li>화상 플랫폼 신규 구축 2건·차세대 통합 플랫폼 기획 1건·개선 2건, 상시 운영·장애 대응·정기 배포·검수</li>
               <li>KRS 화상관리·똑똑수업 신규 기획, 라이브올 클래스 신규 과목 오픈 지원(결제·취소 예외 검증)</li>
               <li>기존 화상 관련 앱 통합·랜딩 및 노후화 콘텐츠 웹(HTML) 전환 기획·검수</li>
               <li>xAPI·로그·VOC 분석 — 현장·사업부 메신저 문의 2년 6개월치·Jira 이슈 147건 → 가이드라인 및 정책 420건, LMS 파라미터·로그인 검증</li>
@@ -1024,7 +1035,7 @@ img,svg{display:block;max-width:100%}
             <p class="pc-meta"><span class="pc-co">㈜웅진씽크빅</span><i class="dot" aria-hidden="true"></i><span class="pc-date">2026.06 – 2026.10</span></p>
             <h3 class="pc-title">KRS 화상관리</h3>
             <p class="pc-sum">지면 교재 중심 조직에 화상 수업을 연계하는 계정·배정·진입 흐름과 검증 항목 설계</p>
-            <p class="pc-kpi">첫 수업 142명 안착 · 오픈 첫날 VOC 0건</p>
+            <div class="pc-kpi pc-kpi--hero"><span><b>142명</b><em>첫 수업 참여 안착</em></span><span><b>0건</b><em>오픈 첫날 VOC</em></span></div>
             <span class="pc-more">자세히 보기
               <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
             </span>
@@ -1032,24 +1043,24 @@ img,svg{display:block;max-width:100%}
           <div class="pc-detail">
             <div class="pd-block">
               <h4>문제 · 근거</h4>
-              <p>KRS는 지면 교재 중심으로 운영되는 조직이라 교사 계정을 구분할 기준과 수업 배정 주체가 정해져 있지 않았습니다. 화상·LMS·입회·배정 방식이 기존 서비스와 모두 달라 그대로 적용할 수 없는 상태였습니다.</p>
+              <p>지면 교재 중심 조직이라 교사 계정을 구분할 기준과 수업 배정 주체가 없었고, 화상·LMS·입회·배정 방식이 기존 서비스와 모두 달라 그대로 적용할 수 없었습니다.</p>
             </div>
             <div class="pd-block">
               <h4>내가 한 일</h4>
               <ul>
                   <li>교사 식별 기준(<b>사번·휴대폰번호·생년월일</b>)과 LMS 전달 파라미터, 로그인 일치 검증 항목 정의</li>
                   <li>교사·학생 진입 흐름과 수업 화면 단순화, 오픈 전 테스트 시나리오·검증 항목 정리</li>
-                  <li>오픈 전일 <b>스케줄 설정 오류를 사전 정정</b>해 첫 수업 142명의 참여를 안정적으로 지원</li>
-                  <li>오픈 초기 모니터링·이슈 대응 체계를 수립하고, 남은 이슈를 원인별로 정리해 사업부로 이관</li>
+                  <li>오픈 전일 <b>스케줄 설정 오류 사전 정정</b>으로 첫 수업 142명 참여 지원</li>
+                  <li>오픈 초기 모니터링·이슈 대응 체계 수립, 남은 이슈는 원인별로 정리해 사업부 이관</li>
               </ul>
             </div>
             <div class="pd-block pd-block--decide">
               <h4>판단 · 대안 비교</h4>
-              <p>계정을 단일 로그인으로 통합하는 안(A) 대신 기존 LMS를 새 창으로 호출하고 파라미터로 식별하는 안(B)을 선택했습니다. 지면 조직의 운영 방식을 바꾸지 않으면서 오픈 일정을 지킬 수 있었습니다.</p>
+              <p>단일 로그인 통합(A) 대신 기존 LMS를 새 창으로 호출해 파라미터로 식별하는 안(B)을 선택했습니다. 지면 조직의 운영 방식을 바꾸지 않고 오픈 일정을 지킬 수 있었습니다.</p>
             </div>
             <div class="pd-block pd-result">
               <h4>결과</h4>
-              <p>10월 1일 첫 수업 142명의 참여를 안정적으로 지원했고, 오픈 첫날 VOC 0건으로 초기 서비스 안정화에 기여했습니다. 오픈 이후 남은 이슈는 원인별로 정리해 사업부가 이어받도록 이관했습니다.</p>
+              <p>10월 1일 첫 수업 142명 참여를 지원하고 오픈 첫날 VOC 0건으로 초기 안정화에 기여했습니다. 남은 이슈는 원인별로 정리해 사업부에 이관했습니다.</p>
             </div>
             <p class="pd-note">입회 661건은 2026.09.30 기준(미래 639·교문 22)입니다. 주 1회·1:1·15분 수업 모델.</p>
           </div>
@@ -1069,12 +1080,12 @@ img,svg{display:block;max-width:100%}
           <div class="pc-detail">
             <div class="pd-block">
               <h4>문제 · 근거</h4>
-              <p>출시 일정과 개발 완료 시점이 이미 정해져 있었고, 상담용 화상은 4~6세 1:1 코칭에 적용하기에는 화면·권한 구조가 맞지 않았습니다. 기존 기능과의 차이를 정리한 문서와 디자인 자료도 거의 없었습니다.</p>
+              <p>출시 일정과 개발 완료 시점은 이미 정해져 있었고, 상담용 화상은 4~6세 1:1 코칭에 맞지 않는 화면·권한 구조였습니다. 기존 기능과의 차이를 정리한 문서도 거의 없었습니다.</p>
             </div>
             <div class="pd-block">
               <h4>내가 한 일</h4>
               <ul>
-                  <li>서비스 방식·입회 정책·화상 솔루션 활용까지 문서 구조를 다시 수립해 요구사항을 개발 단위로 정리</li>
+                  <li>서비스 방식·입회 정책·화상 솔루션 활용까지 문서 구조를 다시 세워 요구사항을 개발 단위로 정리</li>
                   <li>학생·교사 화면 분리와 <b>판서 권한 정책</b> 설계</li>
                   <li>아이 눈높이 흐름(<b>자동 진행·자동 종료·자동 복귀</b>) 제안</li>
                   <li>기존 화상 기능과의 비교 자료로 범위를 합의하고, 운영 이관용 콘텐츠 업로드 가이드 작성</li>
@@ -1082,11 +1093,11 @@ img,svg{display:block;max-width:100%}
             </div>
             <div class="pd-block pd-block--decide">
               <h4>판단 · 대안 비교</h4>
-              <p>기능을 줄이는 안(A) 대신 순서를 정하는 안(B)을 선택했습니다. 아이가 조작하지 않아도 수업이 자동으로 진행·종료되어야 이탈을 줄일 수 있다고 판단했습니다.</p>
+              <p>기능을 줄이는 안(A) 대신 순서를 정하는 안(B)을 선택했습니다. 아이가 조작하지 않아도 수업이 자동 진행·종료되어야 이탈을 줄일 수 있다고 봤습니다.</p>
             </div>
             <div class="pd-block pd-result">
               <h4>결과</h4>
-              <p>기획 시작 3개월 만에 실제 회원 대상으로 오픈했고, 첫 수업 모니터링에서 주요 이슈 없이 운영을 시작했습니다. 이후 운영은 사업부로 이관했습니다.</p>
+              <p>기획 시작 3개월 만에 실제 회원 대상으로 오픈했고, 첫 수업 모니터링에서 주요 이슈 없이 운영을 시작해 사업부로 이관했습니다.</p>
             </div>
             <p class="pd-note">패드·교사·관리자 화면 설계는 단독 담당, 서비스 정책·프로세스는 파트장과 함께 정했습니다.</p>
           </div>
@@ -1106,12 +1117,12 @@ img,svg{display:block;max-width:100%}
           <div class="pc-detail">
             <div class="pd-block">
               <h4>문제 · 근거</h4>
-              <p>결제시스템 솔루션사에서 자사 서비스를 기획했지만 관리자·사용자 기능이 문서로 정리돼 있지 않아 개발과 영업이 각자 다르게 이해했습니다. 주유 현장에서 결제가 어디서 시작되고 취소되는지, 실패 시 무엇을 보여주고 누가 처리하는지도 정해져 있지 않았습니다.</p>
+              <p>관리자·사용자 기능이 문서로 정리돼 있지 않아 개발과 영업이 각자 다르게 이해했습니다. 주유 현장에서 결제가 어디서 시작·취소되는지, 실패 시 무엇을 보여주고 누가 처리하는지도 정해져 있지 않았습니다.</p>
             </div>
             <div class="pd-block">
               <h4>내가 한 일</h4>
               <ul>
-                  <li>주유소결제시스템 관리자·사용자 기능 정의와 <b>주유 결제 흐름·화면 설계</b>, 화면설계서 작성 및 협력사·개발 협의</li>
+                  <li>주유소결제시스템 관리자·사용자 기능 정의, <b>주유 결제 흐름·화면 설계</b>, 화면설계서 작성·협력사 협의</li>
                   <li>수기결제 앱 관리자·사용자 기능을 분리해 정의하고 <b>결제 화면설계서 작성 및 개발 협의</b></li>
                   <li>승인·취소·실패 등 <b>상태별 노출 정보와 처리 주체</b>를 정책으로 정리</li>
                   <li>PG사 환경에 맞춰 <b>승인 요청·응답, 취소, 실패 재처리 흐름</b>과 연동 조건 정의</li>
@@ -1119,11 +1130,11 @@ img,svg{display:block;max-width:100%}
             </div>
             <div class="pd-block pd-block--decide">
               <h4>판단 · 대안 비교</h4>
-              <p>기능을 화면 단위로 나열하는 안(A) 대신 결제 요청→승인→취소 업무 흐름 단위로 묶는 안(B)을 선택했습니다. 매장 담당자의 요구와 개발의 구현 조건을 한 문서에서 함께 확인할 수 있었습니다.</p>
+              <p>기능을 화면 단위로 나열하는 안(A) 대신 결제 요청→승인→취소 업무 흐름 단위로 묶는 안(B)을 선택했습니다. 매장 요구와 개발 조건을 한 문서에서 확인할 수 있었습니다.</p>
             </div>
             <div class="pd-block pd-result">
               <h4>결과</h4>
-              <p>두 서비스의 기능과 화면을 문서로 확정해 개발·영업이 같은 기준으로 논의하게 했습니다. 이후 화상·커머스 서비스에서 결제·접근 정책을 설계하는 기준이 되었습니다.</p>
+              <p>두 서비스의 기능과 화면을 문서로 확정해 개발·영업이 같은 기준으로 논의하게 했고, 이후 화상·커머스 서비스의 결제·접근 정책 설계 기준이 되었습니다.</p>
             </div>
             <p class="pd-note">㈜커넥은 PG사로, 정산 규칙과 가맹점 심사는 직접 수행하지 않았습니다.</p>
 
@@ -1155,12 +1166,12 @@ img,svg{display:block;max-width:100%}
           <div class="pc-detail">
             <div class="pd-block">
               <h4>문제 · 근거</h4>
-              <p>화상 서비스와 기존 화상 관련 앱의 문의가 원인·담당자 없이 반복되었고, 라이브올 클래스 신규 과목 오픈 전에는 확인 기준도 테스트 데이터도 없었습니다. 회원 수 집계가 조회 조건에 따라 달랐고, 결제 화면에는 삭제된 패드 선택란이 남아 있어 패드를 연결하지 않으면 수업이 표시되지 않았습니다.</p>
+              <p>화상 서비스와 기존 앱의 문의가 원인·담당자 없이 반복되었고, 라이브올 클래스 신규 과목 오픈 전에는 확인 기준도 테스트 데이터도 없었습니다. 회원 수 집계가 조회 조건에 따라 달랐고, 결제 화면에는 삭제된 패드 선택란이 남아 패드를 연결하지 않으면 수업이 표시되지 않았습니다.</p>
             </div>
             <div class="pd-block">
               <h4>내가 한 일</h4>
               <ul>
-                  <li>문의·장애를 원인별로 분류해 담당 팀 배분 기준을 수립하고, <b>현장·사업부 메신저 문의 2년 6개월치·Jira 이슈 147건</b>을 분석해 <b>가이드라인 및 정책 420건</b>을 검색형 HTML 운영 가이드로 제작</li>
+                  <li>문의·장애를 원인별로 분류해 담당 팀 배분 기준을 세우고, <b>현장·사업부 메신저 2년 6개월치·Jira 이슈 147건</b>을 분석해 <b>가이드라인·정책 420건</b>으로 검색형 HTML 운영 가이드 제작</li>
                   <li>라이브올 클래스 <b>입회~결제·취소 접근 조건 3단계 정의</b>, 테스트케이스 작성 → 검증·스테이징·운영 배포</li>
                   <li><b>결제·취소 예외 정책</b>을 수립하고, 검증에서 찾은 <b>결제 연동 오류를 오픈 전 조치</b></li>
                   <li><b>패드 연동 회원 65%</b>(2026.01 사업부 근거)를 확인해 북패드 선택 영역 재노출 결정</li>
@@ -1168,7 +1179,7 @@ img,svg{display:block;max-width:100%}
             </div>
             <div class="pd-block pd-block--decide">
               <h4>판단 · 대안 비교</h4>
-              <p>회원 수 집계 기준(최근 1년/전체)에 따라 수치가 달라, 화면 계산값이 아니라 <b>어드민 원본 기준</b>으로 확인했습니다. 패드 미연동 회원이 수업에 진입하지 못하는 문제가 더 컸기 때문에 결제 화면의 선택 영역을 다시 노출하는 방향을 선택했습니다.</p>
+              <p>회원 수 집계 기준(최근 1년/전체)에 따라 수치가 달라 화면 계산값이 아니라 <b>어드민 원본 기준</b>으로 확인했습니다. 패드 미연동 회원의 수업 진입 문제가 더 컸기 때문에 결제 화면의 선택 영역을 다시 노출했습니다.</p>
             </div>
             <div class="pd-block pd-result">
               <h4>결과</h4>
@@ -1192,7 +1203,7 @@ img,svg{display:block;max-width:100%}
           <div class="pc-detail">
             <div class="pd-block">
               <h4>문제 · 근거</h4>
-              <p>신설된 회사로 홈페이지가 없었고, 계열사 고객과 제휴 고객에게 서로 다른 서비스를 제공할 구조가 필요했습니다. 관리자마다 접속 환경과 권한이 달라 업무 범위에 맞는 화면이 필요했습니다.</p>
+              <p>신설 회사로 홈페이지가 없었고, 계열사 고객과 제휴 고객에게 서로 다른 서비스를 제공할 구조가 필요했습니다. 관리자마다 접속 환경과 권한이 달라 업무 범위에 맞는 화면이 필요했습니다.</p>
             </div>
             <div class="pd-block">
               <h4>내가 한 일</h4>
@@ -1205,7 +1216,7 @@ img,svg{display:block;max-width:100%}
             </div>
             <div class="pd-block pd-block--decide">
               <h4>판단 · 대안 비교</h4>
-              <p>화면을 관리자별로 따로 만드는 안(A) 대신 같은 기능을 권한에 따라 다르게 제공하는 안(B)을 선택했습니다. 화면 수를 늘리지 않으면서 중복되거나 누락되는 화면이 없었습니다.</p>
+              <p>화면을 관리자별로 따로 만드는 안(A) 대신 같은 기능을 권한에 따라 다르게 제공하는 안(B)을 선택했습니다. 화면 수를 늘리지 않으면서 중복·누락이 없었습니다.</p>
             </div>
             <div class="pd-block pd-result">
               <h4>결과</h4>
@@ -1252,7 +1263,7 @@ img,svg{display:block;max-width:100%}
           <div class="pc-detail">
             <div class="pd-block">
               <h4>문제 · 근거</h4>
-              <p>일반상담은 고객이, 나중상담은 상담사가 오래 기다리는 구조였습니다. 상담 전 본인인증과 화상 환경 준비에 시간이 걸렸고, 여러 상담·업무를 함께 처리할 때 서류 분류가 복잡했습니다.</p>
+              <p>일반상담은 고객이, 나중상담은 상담사가 오래 기다리는 구조였습니다. 상담 전 본인인증과 화상 환경 준비에 시간이 걸렸고, 여러 업무를 함께 처리할 때 서류 분류가 복잡했습니다.</p>
             </div>
             <div class="pd-block">
               <h4>내가 한 일</h4>
@@ -1265,11 +1276,11 @@ img,svg{display:block;max-width:100%}
             </div>
             <div class="pd-block pd-block--decide">
               <h4>판단 · 대안 비교</h4>
-              <p>상담사 화면을 업무 유형별로 나누는 안(A) 대신 상담사가 실제로 업무를 처리하는 순서대로 재배치하는 안(B)을 선택했습니다. 화면이 바뀌어도 동일한 순서로 업무를 처리할 수 있어 매뉴얼 이관이 수월했습니다.</p>
+              <p>상담사 화면을 업무 유형별로 나누는 안(A) 대신 실제 업무 처리 순서대로 재배치하는 안(B)을 선택했습니다. 화면이 바뀌어도 같은 순서로 업무를 처리할 수 있어 매뉴얼 이관이 수월했습니다.</p>
             </div>
             <div class="pd-block pd-result">
               <h4>결과</h4>
-              <p>예약상담 절차·본인인증 범위·서류 분류 개편안을 화면과 정책으로 반영했습니다. 상담사가 상담 전에 처리하던 업무를 축소하는 방향으로 업무 흐름을 정리했습니다.</p>
+              <p>예약상담 절차·본인인증 범위·서류 분류 개편안을 화면과 정책으로 반영해, 상담사가 상담 전에 처리하던 업무를 줄이는 방향으로 흐름을 정리했습니다.</p>
             </div>
 
           <div class="pd-block pd-out">
@@ -1315,7 +1326,7 @@ img,svg{display:block;max-width:100%}
           <div class="pc-detail">
             <div class="pd-block">
               <h4>문제 · 근거</h4>
-              <p>화상 서비스가 각자 다른 계정·접속 경로·화상 방식으로 운영되어 전체 구조를 파악하기 어려웠습니다. 과목 전환 시 화상 끊김, 다과목 학생 처리, 별도 학습계획 앱을 수업 흐름에 연계하는 방법도 정해져 있지 않았습니다.</p>
+              <p>화상 서비스가 각자 다른 계정·접속 경로·화상 방식으로 운영되어 전체 구조를 파악하기 어려웠습니다. 과목 전환 시 화상 끊김, 다과목 학생 처리, 별도 학습계획 앱을 수업 흐름에 연계하는 방법도 정해지지 않았습니다.</p>
             </div>
             <div class="pd-block">
               <h4>내가 한 일</h4>
@@ -1352,7 +1363,7 @@ img,svg{display:block;max-width:100%}
           <div class="pc-detail">
             <div class="pd-block">
               <h4>문제 · 근거</h4>
-              <p>청년·임직원·그룹사 교육이 각각 따로 관리되고 있었습니다. 강의 영상·과제·산출물을 모아 둘 곳이 없었고, 여러 조건에 맞춰 수료 여부를 판단할 기준도 없었습니다.</p>
+              <p>청년·임직원·그룹사 교육이 따로 관리되고 있었습니다. 강의 영상·과제·산출물을 모아 둘 곳이 없었고, 여러 조건에 맞춰 수료 여부를 판단할 기준도 없었습니다.</p>
             </div>
             <div class="pd-block">
               <h4>내가 한 일</h4>
@@ -1369,7 +1380,7 @@ img,svg{display:block;max-width:100%}
             </div>
             <div class="pd-block pd-result">
               <h4>결과</h4>
-              <p>세 대상의 학습 환경을 하나의 LMS로 통합하고, 개인별 수료 조건과 로그 기준으로 수료 판정 기준을 수립했습니다. 운영 매뉴얼도 함께 인계했습니다.</p>
+              <p>세 대상의 학습 환경을 하나의 LMS로 통합하고, 개인별 수료 조건과 로그 기준으로 수료 판정 기준을 수립해 운영 매뉴얼과 함께 인계했습니다.</p>
             </div>
 
           <div class="pd-block pd-out">
@@ -1406,7 +1417,7 @@ img,svg{display:block;max-width:100%}
           <div class="pc-detail">
             <div class="pd-block">
               <h4>문제 · 근거</h4>
-              <p>결제 솔루션 회사에서 신사업 과제를 함께 담당했습니다. 서비스 구조를 정의하는 일과 사업계획, 인허가 검토가 동시에 필요했습니다.</p>
+              <p>결제 솔루션 회사에서 신사업 과제를 함께 담당했습니다. 서비스 구조 정의와 사업계획, 인허가 검토가 동시에 필요했습니다.</p>
             </div>
             <div class="pd-block">
               <h4>내가 한 일</h4>
@@ -1419,7 +1430,7 @@ img,svg{display:block;max-width:100%}
             </div>
             <div class="pd-block pd-block--decide">
               <h4>판단 · 대안 비교</h4>
-              <p>기능을 먼저 정하고 인허가를 나중에 확인하는 안(A) 대신 인허가 요건을 먼저 확인하고 범위를 정하는 안(B)을 선택했습니다. 요건을 먼저 확인해 범위를 조정하는 편이 개발 범위가 확대되지 않았습니다.</p>
+              <p>기능을 먼저 정하고 인허가를 나중에 확인하는 안(A) 대신 인허가 요건을 먼저 확인하고 범위를 정하는 안(B)을 선택했습니다. 요건을 먼저 봐 범위를 조정하는 편이 개발 범위가 확대되지 않았습니다.</p>
             </div>
             <div class="pd-block pd-result">
               <h4>결과</h4>
@@ -1451,7 +1462,7 @@ img,svg{display:block;max-width:100%}
   <section class="contact" id="contact">
     <div class="container contact-inner">
       <p class="eyebrow" data-reveal>Contact</p>
-      <h2 data-reveal>예약과 결제가 연결된 서비스를,<br>문서로 정리할 기획자를 찾고 계신가요?</h2>
+      <h2 data-reveal>복잡한 서비스 흐름을 구조화하고,<br>실행 가능한 기준으로 만드는 기획자 양한울입니다.</h2>
       <p class="contact-lead" data-reveal>
         화면 하나를 바꿔도 여러 조직이 함께 움직이는 서비스라면, 제가 해 온 일이 필요합니다.
         편하게 연락 주세요.
