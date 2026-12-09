@@ -788,6 +788,11 @@ img,svg{display:block;max-width:100%}
   .shot img{max-height:160mm;object-fit:contain}
   .meaning-break{display:none!important}
 }
+@media print{
+  .pc-detail,.pd-out,.pd-gallery{visibility:visible!important;opacity:1!important;overflow:visible!important}
+  .pd-gallery .shot{display:block!important;visibility:visible!important;opacity:1!important;height:auto!important;max-height:none!important;overflow:visible!important;break-inside:avoid;page-break-inside:avoid}
+  .pd-gallery .shot img{display:block!important;visibility:visible!important;opacity:1!important;width:100%;height:auto!important;max-height:160mm!important;object-fit:contain}
+}
 </style>
 </head>
 <body>
@@ -954,22 +959,22 @@ img,svg{display:block;max-width:100%}
                         <h4>화면 및 산출물</h4>
                         <div class="pd-gallery">
                       <button class="shot shot--half" type="button" data-shot data-full="../v2/images/et-01-service.png" data-alt="헬스케어서비스 소개">
-                        <img src="../v2/images/et-01-service.png" alt="헬스케어서비스 소개" width="1107" height="865" loading="lazy" decoding="async">
+                        <img src="../v2/images/et-01-service.png" alt="헬스케어서비스 소개" width="1107" height="865" loading="eager" decoding="async">
                       </button>
                       <button class="shot shot--half" type="button" data-shot data-full="../v2/images/et-02-apply.png" data-alt="헬스케어서비스 신청">
-                        <img src="../v2/images/et-02-apply.png" alt="헬스케어서비스 신청" width="1108" height="865" loading="lazy" decoding="async">
+                        <img src="../v2/images/et-02-apply.png" alt="헬스케어서비스 신청" width="1108" height="865" loading="eager" decoding="async">
                       </button>
                       <button class="shot shot--half" type="button" data-shot data-full="../v2/images/et-03-content.png" data-alt="콘텐츠 신청">
-                        <img src="../v2/images/et-03-content.png" alt="콘텐츠 신청" width="1108" height="865" loading="lazy" decoding="async">
+                        <img src="../v2/images/et-03-content.png" alt="콘텐츠 신청" width="1108" height="865" loading="eager" decoding="async">
                       </button>
                       <button class="shot shot--half" type="button" data-shot data-full="../v2/images/et-04-member.png" data-alt="제휴사회원 등록정보">
-                        <img src="../v2/images/et-04-member.png" alt="제휴사회원 등록정보" width="1106" height="864" loading="lazy" decoding="async">
+                        <img src="../v2/images/et-04-member.png" alt="제휴사회원 등록정보" width="1106" height="864" loading="eager" decoding="async">
                       </button>
                       <button class="shot shot--half" type="button" data-shot data-full="../v2/images/et-05-member-list.png" data-alt="제휴사회원 목록">
-                        <img src="../v2/images/et-05-member-list.png" alt="제휴사회원 목록" width="1106" height="864" loading="lazy" decoding="async">
+                        <img src="../v2/images/et-05-member-list.png" alt="제휴사회원 목록" width="1106" height="864" loading="eager" decoding="async">
                       </button>
                       <button class="shot shot--half" type="button" data-shot data-full="../v2/images/et-06-billing.png" data-alt="폐기지·수납 관리">
-                        <img src="../v2/images/et-06-billing.png" alt="폐기지·수납 관리" width="1107" height="864" loading="lazy" decoding="async">
+                        <img src="../v2/images/et-06-billing.png" alt="폐기지·수납 관리" width="1107" height="864" loading="eager" decoding="async">
                       </button>
                         </div>
                       </div>
@@ -980,25 +985,25 @@ img,svg{display:block;max-width:100%}
                         <h4>화면 및 산출물</h4>
                         <div class="pd-gallery">
                       <button class="shot shot--tall" type="button" data-shot data-full="../v2/images/hw-01-reserve.png" data-alt="예약신청 (모바일)">
-                        <img src="../v2/images/hw-01-reserve.png" alt="예약신청 (모바일)" width="360" height="780" loading="lazy" decoding="async">
+                        <img src="../v2/images/hw-01-reserve.png" alt="예약신청 (모바일)" width="360" height="780" loading="eager" decoding="async">
                       </button>
                       <button class="shot shot--tall" type="button" data-shot data-full="../v2/images/hw-02-reserve-done.png" data-alt="예약안내 (모바일)">
-                        <img src="../v2/images/hw-02-reserve-done.png" alt="예약안내 (모바일)" width="360" height="780" loading="lazy" decoding="async">
+                        <img src="../v2/images/hw-02-reserve-done.png" alt="예약안내 (모바일)" width="360" height="780" loading="eager" decoding="async">
                       </button>
                       <button class="shot shot--wide" type="button" data-shot data-full="../v2/images/hw-03-list.png" data-alt="상담 대기·예약 목록">
-                        <img src="../v2/images/hw-03-list.png" alt="상담 대기·예약 목록" width="1245" height="496" loading="lazy" decoding="async">
+                        <img src="../v2/images/hw-03-list.png" alt="상담 대기·예약 목록" width="1245" height="496" loading="eager" decoding="async">
                       </button>
                       <button class="shot shot--half" type="button" data-shot data-full="../v2/images/hw-04-verify.png" data-alt="2차 본인인증 · 증빙서류 확인">
-                        <img src="../v2/images/hw-04-verify.png" alt="2차 본인인증 · 증빙서류 확인" width="747" height="876" loading="lazy" decoding="async">
+                        <img src="../v2/images/hw-04-verify.png" alt="2차 본인인증 · 증빙서류 확인" width="747" height="876" loading="eager" decoding="async">
                       </button>
                       <button class="shot shot--wide" type="button" data-shot data-full="../v2/images/hw-05-room.png" data-alt="화상상담실 · 기기 설정">
-                        <img src="../v2/images/hw-05-room.png" alt="화상상담실 · 기기 설정" width="1256" height="614" loading="lazy" decoding="async">
+                        <img src="../v2/images/hw-05-room.png" alt="화상상담실 · 기기 설정" width="1256" height="614" loading="eager" decoding="async">
                       </button>
                       <button class="shot shot--tall" type="button" data-shot data-full="../v2/images/hw-06-mobile-room.png" data-alt="모바일 화상상담실">
-                        <img src="../v2/images/hw-06-mobile-room.png" alt="모바일 화상상담실" width="600" height="1101" loading="lazy" decoding="async">
+                        <img src="../v2/images/hw-06-mobile-room.png" alt="모바일 화상상담실" width="600" height="1101" loading="eager" decoding="async">
                       </button>
                       <button class="shot shot--half" type="button" data-shot data-full="../v2/images/hw-07-docs.png" data-alt="첨부서류 검토">
-                        <img src="../v2/images/hw-07-docs.png" alt="첨부서류 검토" width="746" height="876" loading="lazy" decoding="async">
+                        <img src="../v2/images/hw-07-docs.png" alt="첨부서류 검토" width="746" height="876" loading="eager" decoding="async">
                       </button>
                         </div>
                       </div>
@@ -1009,16 +1014,16 @@ img,svg{display:block;max-width:100%}
                         <h4>화면 및 산출물</h4>
                         <div class="pd-gallery">
                       <button class="shot shot--wide" type="button" data-shot data-full="../v2/images/lms-01-workspace.png" data-alt="워크스페이스 관리">
-                        <img src="../v2/images/lms-01-workspace.png" alt="워크스페이스 관리" width="1219" height="510" loading="lazy" decoding="async">
+                        <img src="../v2/images/lms-01-workspace.png" alt="워크스페이스 관리" width="1219" height="510" loading="eager" decoding="async">
                       </button>
                       <button class="shot shot--wide" type="button" data-shot data-full="../v2/images/lms-02-category.png" data-alt="카테고리 관리">
-                        <img src="../v2/images/lms-02-category.png" alt="카테고리 관리" width="1219" height="510" loading="lazy" decoding="async">
+                        <img src="../v2/images/lms-02-category.png" alt="카테고리 관리" width="1219" height="510" loading="eager" decoding="async">
                       </button>
                       <button class="shot shot--wide" type="button" data-shot data-full="../v2/images/lms-03-course.png" data-alt="과정 관리">
-                        <img src="../v2/images/lms-03-course.png" alt="과정 관리" width="1219" height="510" loading="lazy" decoding="async">
+                        <img src="../v2/images/lms-03-course.png" alt="과정 관리" width="1219" height="510" loading="eager" decoding="async">
                       </button>
                       <button class="shot shot--wide" type="button" data-shot data-full="../v2/images/lms-04-learnlog.png" data-alt="교육생 학습로그">
-                        <img src="../v2/images/lms-04-learnlog.png" alt="교육생 학습로그" width="1219" height="510" loading="lazy" decoding="async">
+                        <img src="../v2/images/lms-04-learnlog.png" alt="교육생 학습로그" width="1219" height="510" loading="eager" decoding="async">
                       </button>
                         </div>
                       </div>
@@ -1029,10 +1034,10 @@ img,svg{display:block;max-width:100%}
                         <h4>화면 및 산출물</h4>
                         <div class="pd-gallery">
                       <button class="shot shot--wide" type="button" data-shot data-full="../v2/images/cn-01-pg-sb.png" data-alt="PG 수기결제 앱 — 화면설계서 24장">
-                        <img src="../v2/images/cn-01-pg-sb.png" alt="PG 수기결제 앱 — 화면설계서 24장" width="2456" height="1113" loading="lazy" decoding="async">
+                        <img src="../v2/images/cn-01-pg-sb.png" alt="PG 수기결제 앱 — 화면설계서 24장" width="2456" height="1113" loading="eager" decoding="async">
                       </button>
                       <button class="shot shot--wide" type="button" data-shot data-full="../v2/images/cn-02-fuel-sb.png" data-alt="주유소결제시스템 — 화면설계서 40장">
-                        <img src="../v2/images/cn-02-fuel-sb.png" alt="주유소결제시스템 — 화면설계서 40장" width="2344" height="1048" loading="lazy" decoding="async">
+                        <img src="../v2/images/cn-02-fuel-sb.png" alt="주유소결제시스템 — 화면설계서 40장" width="2344" height="1048" loading="eager" decoding="async">
                       </button>
                         </div>
                       </div>
@@ -1043,10 +1048,10 @@ img,svg{display:block;max-width:100%}
                         <h4>화면 및 산출물</h4>
                         <div class="pd-gallery">
                       <button class="shot shot--wide" type="button" data-shot data-full="../v2/images/cn-03-hospital.png" data-alt="스마트병원정보시스템 — 화면설계서">
-                        <img src="../v2/images/cn-03-hospital.png" alt="스마트병원정보시스템 — 화면설계서" width="2454" height="1112" loading="lazy" decoding="async">
+                        <img src="../v2/images/cn-03-hospital.png" alt="스마트병원정보시스템 — 화면설계서" width="2454" height="1112" loading="eager" decoding="async">
                       </button>
                       <button class="shot shot--wide" type="button" data-shot data-full="../v2/images/cn-04-wine.png" data-alt="온라인 와인 플랫폼 — 화면설계서">
-                        <img src="../v2/images/cn-04-wine.png" alt="온라인 와인 플랫폼 — 화면설계서" width="2445" height="1108" loading="lazy" decoding="async">
+                        <img src="../v2/images/cn-04-wine.png" alt="온라인 와인 플랫폼 — 화면설계서" width="2445" height="1108" loading="eager" decoding="async">
                       </button>
                         </div>
                       </div>
@@ -1545,7 +1550,39 @@ img,svg{display:block;max-width:100%}
   document.addEventListener('click',function(e){if(!e.target.closest('.header-inner'))close();});
   document.addEventListener('keydown',function(e){if(e.key==='Escape'&&nav.classList.contains('is-open')){close();toggle.focus();}});
   window.matchMedia('(max-width:760px)').addEventListener('change',close);
-  document.querySelectorAll('.pdf-save').forEach(function(btn){btn.addEventListener('click',function(){window.print();});});
+  var printing=false;
+  document.querySelectorAll('.pdf-save').forEach(function(btn){
+    btn.addEventListener('click',async function(){
+      if(printing)return;
+      printing=true;btn.disabled=true;
+      var original=btn.innerHTML;btn.textContent='이미지 준비 중…';
+      var imgs=Array.from(document.querySelectorAll('.pc-detail .shot img'));
+      try{
+        var results=await Promise.all(imgs.map(function(img){
+          img.loading='eager';
+          return new Promise(function(resolve){
+            if(img.complete&&img.naturalWidth){resolve(true);return;}
+            var timer;
+            function finish(ok){clearTimeout(timer);img.removeEventListener('load',loaded);img.removeEventListener('error',failed);resolve(ok);}
+            function loaded(){finish(true);}
+            function failed(){finish(false);}
+            img.addEventListener('load',loaded);img.addEventListener('error',failed);
+            timer=setTimeout(function(){finish(false);},20000);
+            if(img.complete)finish(img.naturalWidth>0);
+          }).then(async function(ok){
+            if(ok&&img.decode){try{await img.decode();}catch(e){}}
+            return ok;
+          });
+        }));
+        if(results.some(function(ok){return !ok;})){
+          alert('일부 산출물 이미지를 불러오지 못했습니다. 인터넷 연결을 확인하고 PDF 저장을 다시 시도해 주세요.');
+          return;
+        }
+        btn.innerHTML=original;
+        window.print();
+      }finally{btn.innerHTML=original;btn.disabled=false;printing=false;}
+    });
+  });
   window.addEventListener('beforeprint',function(){document.querySelectorAll('.pc-detail img[loading="lazy"]').forEach(function(img){img.loading='eager';});});
 })();
 </script>
