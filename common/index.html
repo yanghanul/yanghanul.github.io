@@ -672,12 +672,21 @@ img,svg{display:block;max-width:100%}
 
 /* Meaning-based wrapping: desktop breaks, natural wrapping on narrow screens */
 .meaning-break{display:none}
-@media (min-width:761px){.sec-desc .meaning-break,.strength p .meaning-break,.contact-lead .meaning-break{display:inline}}
-@media (min-width:921px){.hero-copy .meaning-break{display:inline}}
+@media (min-width:761px) and (max-width:1199px){.sec-desc .meaning-break,.strength p .meaning-break,.contact-lead .meaning-break{display:inline}}
+@media (min-width:921px) and (max-width:1199px){.hero-copy .meaning-break{display:inline}}
 .hero-claim,.sec-head h2,.contact h2,.strength h3,.pc-title,.work-step h3,.modal h3{text-wrap:balance;word-break:keep-all;overflow-wrap:anywhere}
 .hero-lead,.sec-desc,.strength p,.work-step p,.tl-list li,.pc-sum,.pd-block p,.pd-block li,.contact-lead{text-wrap:pretty;word-break:keep-all;overflow-wrap:anywhere}
 .work-step strong,.pc-kpi,.pc-meta,.tl-date{word-break:keep-all;overflow-wrap:anywhere}
 @media(max-width:760px){.contact h2 br{display:none}.contact h2 br::after{content:" "}}
+
+/* Wide screens: use available space rather than forced short lines */
+@media (min-width:1200px){
+  :root{--max:1280px}
+  .hero-grid{grid-template-columns:minmax(0,1.55fr) minmax(0,.75fr);gap:clamp(32px,4vw,56px)}
+  .sec-head,.sec-desc,.contact-lead{max-width:none}
+  .hero-lead,.sec-desc,.strength p,.contact-lead,.pc-sum,.tl-list li{text-wrap:wrap}
+  .hero-claim,.sec-head h2,.strength h3,.pc-title{text-wrap:wrap}
+}
 </style>
 </head>
 <body>
