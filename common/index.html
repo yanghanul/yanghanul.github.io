@@ -660,6 +660,15 @@ img,svg{display:block;max-width:100%}
 @media print{
   .ach-panel,.strength,.pcard,.career-note,.ai-card{break-inside:avoid}
 }
+
+/* Common portfolio: focused content and cyclic workflow */
+.hero-stats>div{padding:19px 0;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:2px}
+.hero-stats>div:first-of-type{margin-top:16px}.hero-stats strong{font-size:clamp(1.6rem,3vw,2.1rem);line-height:1.15;letter-spacing:-.04em}.hero-stats span{font-size:14px;color:var(--muted)}
+.strength-grid .strength{display:flex;flex-direction:column}.strength-grid .strength .ev{margin-top:auto;padding-top:14px;border-top:1px solid var(--line)}.strength-grid .strength>p:not(.ev){margin-bottom:16px}
+.work-cycle{margin-top:clamp(32px,4vw,52px)}.work-cycle .work-grid{margin-top:0;border:0;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;align-items:stretch}.work-cycle .work-step{position:relative;display:flex;flex-direction:column;border:1px solid var(--line);border-radius:12px;padding:18px 14px!important;background:var(--white)}.work-cycle .work-step:not(:last-child)::after{content:"→";position:absolute;right:-14px;top:40px;width:14px;text-align:center;color:var(--muted);font-size:12px}.work-step h3{font-size:14px;line-height:1.5;margin-top:10px}.work-step .work-evidence{font-size:12px;padding-top:12px;border-top:1px solid var(--line);margin-top:auto}.work-step p:not(.work-evidence){margin-bottom:16px}
+.cycle-return{position:relative;margin:0 9.8%;height:44px;border:1px solid var(--muted);border-top:0;border-radius:0 0 10px 10px;display:flex;align-items:flex-end;justify-content:center}.cycle-return::before{content:"";position:absolute;top:0;left:-5px;border-left:4px solid transparent;border-right:4px solid transparent;border-bottom:7px solid var(--muted)}.cycle-return span{position:relative;bottom:-11px;padding:0 12px;background:var(--white);color:var(--muted);font-size:12px}
+.career-group{font-size:15px;margin-top:36px;letter-spacing:-.02em}.career-group+.timeline{margin-top:12px}.timeline--past .tl-item{padding-top:16px;padding-bottom:16px}.pc-kpi{font-size:12.5px;line-height:1.6}.pc-kpi::before{align-self:flex-start;margin-top:9px}
+@media(max-width:1024px){.work-cycle{position:relative;padding-right:24px}.work-cycle .work-grid{grid-template-columns:1fr;gap:15px}.work-cycle .work-step{padding:18px!important;border:1px solid var(--line)!important}.work-cycle .work-step:not(:last-child)::after{content:"↓";top:auto;bottom:-16px;right:50%;height:15px;width:16px}.cycle-return{position:absolute;top:24px;bottom:24px;right:0;width:20px;height:auto;margin:0;border:1px solid var(--muted);border-left:0;border-radius:0 10px 10px 0}.cycle-return::before{top:-5px;left:0;border:0;border-top:4px solid transparent;border-bottom:4px solid transparent;border-right:7px solid var(--muted)}.cycle-return span{writing-mode:vertical-rl;position:absolute;right:-8px;bottom:50%;transform:translateY(50%);padding:8px 0;font-size:11px}}
 </style>
 </head>
 <body>
@@ -668,238 +677,39 @@ img,svg{display:block;max-width:100%}
 <header class="site-header">
   <div class="header-inner">
     <a class="brand" href="#top">양한울<span>Yang Hanul</span></a>
-    <nav class="nav" aria-label="페이지 목차">
-      <a href="#work">일하는 방식</a>
-      <a href="#strengths">핵심 역량</a>
-      <a href="#career">경력</a>
-      <a href="#projects">프로젝트</a>
-      <a href="#contact" class="nav-contact">연락처</a>
-    </nav>
+    <nav class="nav" aria-label="페이지 목차"><a href="#strengths">핵심 역량</a><a href="#work">일하는 방식</a><a href="#career">경력</a><a href="#projects">주요 기획 사례</a><a href="#contact" class="nav-contact">연락처</a></nav>
   </div>
 </header>
 
 <main id="main">
 
 <!-- ================= HERO ================= -->
-  <section class="hero" id="top">
-    <div class="container hero-grid">
-      <div class="hero-copy">
-        <p class="eyebrow" data-reveal>서비스 기획자 · 웹·앱 서비스 구축 및 운영 · 정책·데이터 설계</p>
-        <h1 data-reveal>양한울</h1>
-        <p class="hero-role" data-reveal>
-          <span>화면·데이터 명세</span><i aria-hidden="true"></i>
-          <span>결제·인증 정책</span><i aria-hidden="true"></i>
-          <span>어드민·권한 설계</span>
-        </p>
-
-        <h2 class="hero-claim" data-reveal>
-          복잡한 서비스 흐름을 구조화하고,<br>
-          화면·데이터·운영 정책을 함께 설계하는 기획자
-        </h2>
-
-        <div class="hero-leads" data-reveal>
-          <p class="hero-lead">화상 플랫폼 신규 구축 2건·차세대 통합 플랫폼 기획 1건·개선 2건과 주유소결제시스템, 케어 플랫폼에서 화면 설계에 입출력 값과 상태 전이를 함께 정의하고, 어드민·외부 API·권한 구조를 정책으로 정리해 왔습니다. 요구사항과 목업, 반복 문의 정리에는 AI를 활용하되, 판단이 필요한 기준은 원본과 대조해 직접 확정합니다.</p>
-        </div>
-
-        <dl class="hero-meta" data-reveal>
-          <dt>산업</dt>
-          <dd>결제·O2O · 케어 · 교육 · 화상 플랫폼</dd>
-          <dt>담당 범위</dt>
-          <dd>B2C 웹·앱 · 관리자(백오피스) · 상담사 시스템 · 외부 API 연동</dd>
-          <dt>주요 업무</dt>
-          <dd>화면·데이터 통합 명세 · 정책·상태 전이 설계 · 권한 구조 · QA·배포·운영</dd>
-          <dt>경력</dt>
-          <dd>서비스 기획 5년+ · 교육 기획·운영 포함 총 9년+</dd>
-        </dl>
-
-        <div class="hero-actions" data-reveal>
+  <section class="hero" id="top"><div class="container hero-grid"><div class="hero-copy"><p class="eyebrow" data-reveal>서비스 기획자 · Service Planner</p><h1 data-reveal>양한울</h1><p class="hero-role" data-reveal><span>서비스 기획</span><i aria-hidden="true"></i><span>플랫폼 설계</span><i aria-hidden="true"></i><span>운영 및 고도화</span></p><h2 class="hero-claim" data-reveal>사업과 사용자의 문제를 이해하고, 실행 가능한 서비스로 설계하는 기획자</h2><div class="hero-leads" data-reveal><p class="hero-lead">사업 목적과 사용자 특성을 바탕으로 서비스 구조, 정책, 프로세스를 설계하며 사용자 화면부터 관리자 시스템, 시스템 간 연동까지 기획합니다.</p><p class="hero-lead">데이터와 AI를 활용해 문제를 분석하고, 유관 부서와 협업하며 신규 서비스 구축부터 출시 및 운영 고도화까지 실행합니다.</p></div><div class="hero-actions" data-reveal>
           <a class="btn btn--solid" href="#projects">
-            명세·정책 설계 사례 보기
+            주요 기획 사례 보기
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
           </a>
           <a class="btn btn--ghost" href="#contact">연락하기</a>
-        </div>
-      </div>
-
-      <aside class="hero-panel ach-panel" data-reveal aria-label="핵심 성과 3가지">
-        <p class="hp-label">핵심 성과</p>
-        <div class="ach-list">
-          <article class="ach">
-            <div class="ach-top"><span class="ach-no">01</span><h3>화면·데이터 통합 명세</h3></div>
-            <p class="ach-where">㈜웅진씽크빅 화상 플랫폼</p>
-            <ul>
-              <li>수업 <b>배정·입장·종료 흐름</b>과 교사·학생·관리자 권한을 화면과 문서로 정의</li><li>LMS 전달 <b>파라미터와 로그인 일치 검증</b> 항목 정의 — 첫 수업 142명의 참여를 안정적으로 지원</li>
-            </ul>
-          </article>
-          <article class="ach">
-            <div class="ach-top"><span class="ach-no">02</span><h3>결제·인증 상태 전이</h3></div>
-            <p class="ach-where">㈜커넥 · ㈜구루미</p>
-            <ul>
-              <li>승인·취소·<b>실패 후 재처리</b>까지 상태를 나누고 처리 주체를 정책으로 정리</li><li>예약·<b>본인인증 범위</b>와 인증 미완료 고객의 처리 단계 설계</li>
-            </ul>
-          </article>
-          <article class="ach">
-            <div class="ach-top"><span class="ach-no">03</span><h3>AI 활용 문서 검증</h3></div>
-            <p class="ach-where">요구사항 · 명세 · VOC</p>
-            <ul>
-              <li><b>요구사항·목업 초안</b>을 AI로 도출하고, 정책과 권한은 원본 대조로 확정</li><li>현장·사업부 메신저 <b>문의 2년 6개월치 · Jira 이슈 147건</b> 분석 → <b>가이드라인·정책 420건</b> 정리, 검색형 HTML 운영 가이드 제작</li>
-            </ul>
-          </article>
-        </div>
-      </aside>
-    </div>
-
-    <div class="container">
-      <div class="proof" data-reveal>
-        <div>
-          <strong>구축 2건 · 차세대 1건 · 개선 2건</strong>
-          <span>화상 플랫폼을 기획부터 운영 이관까지</span>
-        </div>
-        <div>
-          <strong>가이드라인·정책 420건</strong>
-          <span>메신저 2년 6개월·Jira 147건 분석 → 검색형 HTML 운영 가이드</span>
-        </div>
-        <div>
-          <strong>권한별 화면 분리</strong>
-          <span>교보다솜케어 회원 등급·관리자 권한 설계</span>
-        </div>
-        <div>
-          <strong>오픈 첫날 VOC 0건</strong>
-          <span>첫 수업 142명 참여 · 오픈 초기 안정화 · 결제 오류 사전 조치</span>
-        </div>
-      </div>
-    </div>
-  </section>
+        </div></div><aside class="hero-panel hero-stats" data-reveal aria-label="경력 요약"><p class="hp-label">경력 요약</p><div><strong>5년+</strong><span>서비스 기획 경력</span></div><div><strong>9년+</strong><span>교육·기획·운영 총 경력</span></div><div><strong>9건</strong><span>대표 기획 사례</span></div></aside></div></section>
   <!-- ================= HOW I WORK ================= -->
-  <section class="sec sec--line" id="work">
-    <div class="container">
-      <div class="sec-head" data-reveal>
-        <p class="eyebrow">How I work</p>
-        <h2>목적에서 운영까지, <em>같은 순서</em>로 일합니다</h2>
-        <p class="sec-desc">
-          화면을 설계하기 전에 목적과 데이터 흐름을 정의하고, 판단한 내용은 문서로 남깁니다.
-        </p>
-      </div>
-
-      <div class="work-grid">
-        <div class="work-step" data-reveal>
-          <span class="num">01</span>
-          <strong>목적</strong>
-          <p>이 기능이 없으면 무엇이 불편한지, 누가 어떤 문제를 겪는지 먼저 문장으로 정리합니다.</p>
-        </div>
-        <div class="work-step" data-reveal>
-          <span class="num">02</span>
-          <strong>흐름</strong>
-          <p>고객·운영자·파트너가 지나는 순서를 화면 단위로 나누고, 어디서 멈추는지 확인합니다.</p>
-        </div>
-        <div class="work-step" data-reveal>
-          <span class="num">03</span>
-          <strong>명세</strong>
-          <p>입출력 값과 상태 전이, 처리되지 않는 경우를 문서에 정의해 개발·디자인이 같은 기준으로 판단하도록 합니다.</p>
-        </div>
-        <div class="work-step" data-reveal>
-          <span class="num">04</span>
-          <strong>실행</strong>
-          <p>목업과 화면 설계서로 해석 차이와 재작업을 예방하고, WBS와 테스트 케이스로 검수합니다.</p>
-        </div>
-        <div class="work-step" data-reveal>
-          <span class="num">05</span>
-          <strong>운영</strong>
-          <p>오픈 이후 문의와 로그를 유형별로 정리해 다음 개선 과제와 확인 지표로 연결합니다.</p>
-        </div>
-      </div>
-
-      <div class="ai-compact">
-        <div class="ai-compact-head" data-reveal>
-          <h3>AI는 초안까지, 기준은 제가 확정합니다</h3>
-          <p>요구사항 정리 · 명세 검토 · VOC 유형화에 실제로 활용한 방식</p>
-        </div>
-        <div class="ai-grid">
-          <article class="ai-card" data-reveal>
-            <div class="ai-top"><span class="ai-no">CASE 01</span><span class="ai-tool">요구사항 정리</span></div>
-            <h3>흩어진 요청을 목적·입출력·예외 초안으로</h3>
-            <p class="ai-when">회의록·메신저 요청을 정리해 요구사항 목록과 누락된 조건을 도출하고, 운영 흐름과 대조해 확정·보류로 구분합니다.</p>
-          </article>
-          <article class="ai-card" data-reveal>
-            <div class="ai-top"><span class="ai-no">CASE 02</span><span class="ai-tool">명세 검토</span></div>
-            <h3>명세에서 빠진 조건과 어긋나는 정책 검토</h3>
-            <p class="ai-when">정책·권한·예외를 항목으로 나눈 문서를 AI로 우선 검토해, 누락된 경우의 수를 확인 목록으로 정리합니다.</p>
-          </article>
-          <article class="ai-card" data-reveal>
-            <div class="ai-top"><span class="ai-no">CASE 03</span><span class="ai-tool">VOC 유형화</span></div>
-            <h3>반복 문의를 유형별로, 검색형 가이드로</h3>
-            <p class="ai-when">현장·사업부 메신저 문의 약 2년 6개월치와 Jira 이슈 147건을 분석해 가이드라인 및 정책 420건으로 정리하고, 검색형 HTML 운영 가이드를 직접 제작했습니다.</p>
-          </article>
-        </div>
-      </div>
-    </div>
-  </section>
+  <section class="sec sec--alt" id="strengths"><div class="container"><div class="sec-head" data-reveal><p class="eyebrow">Core strengths</p><h2>문제를 이해하고 <em>해결하는 기획 역량</em></h2><p class="sec-desc">실제 기획 경험을 바탕으로 문제 정의부터 서비스 설계, 실행 및 개선까지 연결합니다.</p></div><div class="strength-grid"><article class="strength" data-reveal><span class="num">01</span><h3>사업 목적 및 사용자 문제 정의</h3><p>사업 추진 배경과 사용자 특성을 이해하고, 해결해야 할 문제와 서비스의 기획 방향을 구체화합니다.</p><p class="ev">대표 기획 사례 · ThinkMeet · 똑똑수업 · 한화생명</p></article><article class="strength" data-reveal><span class="num">02</span><h3>서비스 구조 및 정책 설계</h3><p>사용자와 관리자 기능, 시스템 간 연동, 권한 및 예외 처리까지 고려하여 서비스 전반을 설계합니다.</p><p class="ev">대표 기획 사례 · KRS · LG AI연구원 · 교보다솜케어 · PG 결제</p></article><article class="strength" data-reveal><span class="num">03</span><h3>데이터·AI 기반 서비스 개선</h3><p>운영 데이터와 현장 문의를 바탕으로 개선 과제를 도출하고, AI를 활용하여 문제 분석과 기획 결과물을 구체화합니다.</p><p class="ev">대표 기획 사례 · 화상 서비스 운영 및 개선 · ThinkMeet · 한화생명</p></article><article class="strength" data-reveal><span class="num">04</span><h3>프로젝트 실행 및 운영 관리</h3><p>유관 부서 간 요구사항을 조율하고 일정, 개발 검수, 테스트, 배포 및 운영까지 프로젝트 수행 과정을 관리합니다.</p><p class="ev">대표 기획 사례 · 콘텐츠 웹 전환 · KRS · 똑똑수업</p></article></div></div></section>
   <!-- ================= STRENGTHS ================= -->
-  <section class="sec sec--alt" id="strengths">
-    <div class="container">
-      <div class="sec-head" data-reveal>
-        <p class="eyebrow">Core strengths</p>
-        <h2>화면과 데이터를 <em>한 문서</em>로, 권한과 예외까지 정리합니다</h2>
-        <p class="sec-desc">
-          화면을 설계하기 전에 목적과 입출력, 상태 전이를 먼저 정의하고, 바뀐 기준은 문서로 남깁니다.
-          개발, 디자인, 운영이 같은 문서를 기준으로 판단하도록 만드는 일이 제가 가장 잘하는 일입니다.
-        </p>
-      </div>
-
-      <div class="strength-grid">
-        <article class="strength" data-reveal>
-          <span class="num">01</span>
-          <h3>화면·데이터 통합 명세</h3>
-          <p>화면 설계에 어떤 값이 들어오고 어디로 나가는지, 어떤 조건에서 상태가 바뀌는지를 함께 정의합니다. 개발이 화면만 보고 동작을 추측하지 않도록 만드는 것이 목표입니다.</p>
-          <p class="ev">관련 업무 · <b>KRS 화상관리·똑똑수업</b> · 주유소결제시스템·PG 수기결제 앱</p>
-        </article>
-
-        <article class="strength" data-reveal>
-          <span class="num">02</span>
-          <h3>프론트·어드민·외부 API를 함께 점검</h3>
-          <p>백오피스에서 관리하는 값과 사용자 화면의 값이 같은 기준인지, 외부 결제·인증 서비스와 주고받는 요청과 응답이 실패하면 어디서 다시 처리하는지를 확인합니다.</p>
-          <p class="ev">관련 업무 · <b>기존·신규 서비스 어드민 로그인 연동</b> · SaaS LMS 연동 · 오프라인 현장·모바일 앱 연동</p>
-        </article>
-
-        <article class="strength" data-reveal>
-          <span class="num">03</span>
-          <h3>AI로 초안, 기준은 직접 확정</h3>
-          <p>요구사항·목업·VOC 유형화는 AI로 빠르게 도출하고, 정책과 권한, 처리 기준은 원본과 대조해 직접 확정합니다. 검토 항목을 문서로 남겨 다음 기획에서도 같은 기준으로 활용합니다.</p>
-          <p class="ev">관련 업무 · <b>요구사항 초안</b> · 화면 목업 · Jira 147건 → 가이드라인·정책 420건</p>
-        </article>
-      </div>
-    </div>
-  </section>
+  <section class="sec" id="work"><div class="container"><div class="sec-head" data-reveal><p class="eyebrow">How I work</p><h2>발견에서 개선까지, <em>지속적으로 발전하는 서비스</em>를 만듭니다.</h2><p class="sec-desc">문제를 발견하고 구조화하는 것에서 시작해, 실행과 운영을 거쳐 다음 개선 과제로 연결합니다.</p></div><div class="work-cycle"><div class="work-grid"><div class="work-step" data-reveal><span class="num">01</span><strong>발견</strong><h3>요청 이면의 문제를 파악합니다.</h3><p>요구사항을 그대로 받아들이기보다 사업 목적, 현장 의견, 운영 데이터를 확인하여 실제로 해결해야 할 문제를 정의합니다.</p><p class="work-evidence">대표 사례 · 한화생명 · 콘텐츠 웹 전환</p></div><div class="work-step" data-reveal><span class="num">02</span><strong>구조화</strong><h3>기능보다 서비스의 흐름을 먼저 설계합니다.</h3><p>사용자와 관리자의 역할, 시스템 간 연동, 권한 및 예외 상황을 고려해 전체 서비스 구조를 설계합니다.</p><p class="work-evidence">대표 사례 · ThinkMeet · KRS · LG AI연구원</p></div><div class="work-step" data-reveal><span class="num">03</span><strong>합의</strong><h3>서로 다른 이해관계를 공통의 기준으로 정리합니다.</h3><p>정책 문서, 화면 설계 및 프로토타입을 활용하여 사업부와 개발팀이 동일한 서비스 구조를 이해하고 검토할 수 있도록 합니다.</p><p class="work-evidence">대표 사례 · ThinkMeet · 교보다솜케어</p></div><div class="work-step" data-reveal><span class="num">04</span><strong>실행</strong><h3>기획 의도가 실제 서비스에 반영되는지 확인합니다.</h3><p>일정 관리, 개발 검수, 예외 상황 테스트 및 배포 검증을 통해 설계한 정책과 기능이 실제 서비스에서 구현되었는지 확인합니다.</p><p class="work-evidence">대표 사례 · KRS · 똑똑수업 · 콘텐츠 웹 전환</p></div><div class="work-step" data-reveal><span class="num">05</span><strong>개선</strong><h3>출시 이후의 문제를 다음 기획 과제로 연결합니다.</h3><p>운영 과정에서 발생하는 문의와 장애의 원인을 분석하고, 반복되는 문제는 기능 개선이나 운영 정책, 가이드 구축으로 연결합니다.</p><p class="work-evidence">대표 사례 · 화상 서비스 운영 및 개선 · AI 운영 가이드</p></div></div><div class="cycle-return"><span>운영 결과를 다음 기획으로 연결</span></div></div></div></section>
   <!-- ================= CAREER ================= -->
-  <section class="sec" id="career">
+  <section class="sec sec--alt" id="career">
     <div class="container">
-      <div class="sec-head" data-reveal>
-        <p class="eyebrow">Career</p>
-        <h2>결제에서 시작해, <em>화면·데이터 명세</em>와 운영까지 넓혔습니다</h2>
-        <p class="sec-desc">
-          결제시스템 솔루션사에서 서비스 기획을 시작해 케어·비대면 플랫폼과 화상 플랫폼의 구축·운영을 맡아왔습니다.
-          지금은 화상 플랫폼을 기획·운영하며 정책과 화면, 데이터를 문서로 정리하고 있습니다.
-        </p>
-      </div>
+      <div class="sec-head" data-reveal><p class="eyebrow">Career</p><h2>경험을 통해 <em>기획의 범위와 깊이</em>를 확장해 왔습니다.</h2><p class="sec-desc">고객과 현장의 요구를 이해하는 것에서 시작해, 요구사항 이면의 목적과 문제를 파악하는 역량을 쌓아왔습니다. 기능 및 화면 설계에서 서비스 구조와 정책, 시스템 연계, 플랫폼 구축 및 운영 개선으로 기획의 범위를 확장하며 문제를 실질적인 해결 방안으로 구체화해 왔습니다.</p></div>
 
-      <div class="career-note" data-reveal>
-        <b>결제·권한 경험</b> · ㈜커넥(2021.03–2023.10) 주유소결제시스템·수기결제 앱에서 승인·취소·실패 처리를 설계했고,
-        ㈜엘더트리엔(2025.01–2025.03) 교보다솜케어에서 회원 등급·관리자 권한별 화면을 설계했습니다.
-      </div>
+      
 
-      <ol class="timeline">
+      <h3 class="career-group">서비스 기획 경력</h3><ol class="timeline">
         <li class="tl-item is-current" data-reveal>
           <div class="tl-date"><b>2025.07 – 현재</b><span>프리랜서</span></div>
           <div class="tl-body">
             <h3><span class="co">㈜웅진씽크빅</span><span class="role">서비스기획팀</span></h3>
             <p class="tl-dept">유아·키즈·초등 스마트러닝 교육기업 · 화상서비스 파트</p>
-            <ul class="tl-list">
-              <li>화상 플랫폼 신규 구축 2건·차세대 통합 플랫폼 기획 1건·개선 2건, 상시 운영·장애 대응·정기 배포·검수</li>
-              <li>KRS 화상관리·똑똑수업 신규 기획, 라이브올 클래스 신규 과목 오픈 지원(결제·취소 예외 검증)</li>
-              <li>기존 화상 관련 앱 통합·랜딩 및 노후화 콘텐츠 웹(HTML) 전환 기획·검수</li>
-              <li>xAPI·로그·VOC 분석 — 현장·사업부 메신저 문의 2년 6개월치·Jira 이슈 147건 → 가이드라인 및 정책 420건, LMS 파라미터·로그인 검증</li>
-            </ul>
-            <div class="tl-tags"><span>화면·데이터 명세</span><span>정책·권한</span><span>QA·배포</span><span>VOC</span></div>
+            <ul class="tl-list"><li>신규 화상 학습 서비스 및 통합 플랫폼 기획</li><li>화상 서비스 7종의 운영 및 개선 기획</li><li>서비스 정책, 사용자 프로세스 및 시스템 연동 설계</li><li>AI 기반 운영 가이드 및 프로토타입 제작</li><li>프로젝트 일정 관리, 개발 검수 및 배포</li></ul>
+            <div class="tl-tags"><span>플랫폼 기획</span><span>운영 고도화</span><span>AI 활용</span><span>프로젝트 관리</span></div>
           </div>
         </li>
 
@@ -908,11 +718,8 @@ img,svg{display:block;max-width:100%}
           <div class="tl-body">
             <h3><span class="co">㈜엘더트리엔</span><span class="role">서비스기획팀</span></h3>
             <p class="tl-dept">홈페이지·금융 및 보험 컨설팅 구축 웹에이전시</p>
-            <ul class="tl-list">
-              <li>교보다솜케어 홈페이지·상담사 시스템 구축 — 회원 등급별 케어 구조</li>
-              <li>관리자·상담사 권한별 업무 화면 설계, 정보 구조도 작성과 통합 테스트</li>
-            </ul>
-            <div class="tl-tags"><span>권한 설계</span><span>정보 구조도</span><span>통합 테스트</span></div>
+            <ul class="tl-list"><li>헬스케어 홈페이지 및 내부 운영 시스템 기획</li><li>현업 인터뷰를 통한 요구사항 및 업무 프로세스 정의</li><li>회원 관리, 상담 업무 및 관리자 기능 설계</li></ul>
+            <div class="tl-tags"><span>요구사항 분석</span><span>업무 시스템</span><span>화면 설계</span></div>
           </div>
         </li>
 
@@ -921,11 +728,8 @@ img,svg{display:block;max-width:100%}
           <div class="tl-body">
             <h3><span class="co">㈜구루미</span><span class="role">서비스기획팀</span></h3>
             <p class="tl-dept">화상 AI 플랫폼 솔루션사</p>
-            <ul class="tl-list">
-              <li>한화생명 모바일화상상담 — 예약·본인인증·상담 흐름, 상담사 업무 순서 재배치</li>
-              <li>LG AI연구원 LMS — 솔루션 선정, 수료 판정 규칙, 운영 매뉴얼</li>
-            </ul>
-            <div class="tl-tags"><span>인증·예약 흐름</span><span>LMS</span><span>운영 매뉴얼</span></div>
+            <ul class="tl-list"><li>SaaS형 학습관리 플랫폼 구축 및 내재화 기획</li><li>모바일 화상상담 서비스 고도화</li><li>서비스 정책, 사용자 프로세스 및 관리자 기능 설계</li></ul>
+            <div class="tl-tags"><span>플랫폼 설계</span><span>서비스 고도화</span><span>사용자 경험</span></div>
           </div>
         </li>
 
@@ -934,24 +738,18 @@ img,svg{display:block;max-width:100%}
           <div class="tl-body">
             <h3><span class="co">㈜커넥</span><span class="role">전략기획팀</span></h3>
             <p class="tl-dept">PG(전자지급결제대행)사</p>
-            <ul class="tl-list">
-              <li>주유소결제시스템 — 관리자·사용자 기능, 주유 결제 흐름·화면, 협력사·개발 협의</li>
-              <li>PG 수기결제 앱 — 승인·취소·실패 상태 전이와 재처리 흐름, 화면설계서 작성</li>
-              <li>스마트병원정보시스템·온라인 와인 플랫폼 사업기획, 인허가·제안서</li>
-            </ul>
-            <div class="tl-tags"><span>결제 상태 전이</span><span>정책·예외</span><span>화면설계서</span><span>사업기획</span></div>
+            <ul class="tl-list"><li>PG 결제 앱 및 업종 특화 결제 시스템 기획</li><li>사용자·관리자 기능 및 결제 정책 설계</li><li>신규 사업 발굴 및 서비스 기획</li></ul>
+            <div class="tl-tags"><span>결제 서비스</span><span>기능 설계</span><span>사업기획</span></div>
           </div>
         </li>
 
-        <li class="tl-item" data-reveal>
+        </ol><h3 class="career-group">이전 경력 · 교육 기획 및 운영</h3><ol class="timeline timeline--past"><li class="tl-item" data-reveal>
           <div class="tl-date"><b>2020.11 – 2021.02</b><span>대리</span></div>
           <div class="tl-body">
             <h3><span class="co">㈜에이드컨설팅</span><span class="role">교육사업부</span></h3>
             <p class="tl-dept">교육컨설팅사</p>
-            <ul class="tl-list">
-              <li>삼성증권 온라인 교육 페스티벌 기획·운영, 교육 솔루션 제안서</li>
-            </ul>
-            <div class="tl-tags"><span>교육사업</span><span>콘텐츠 기획</span></div>
+            <ul class="tl-list"><li>온라인 교육 행사 기획·운영 및 교육 솔루션 제안서 작성</li></ul>
+            
           </div>
         </li>
 
@@ -960,10 +758,8 @@ img,svg{display:block;max-width:100%}
           <div class="tl-body">
             <h3><span class="co">㈜글로벌액션러닝그룹</span><span class="role">교육운영팀</span></h3>
             <p class="tl-dept">교육컨설팅사</p>
-            <ul class="tl-list">
-              <li>맞춤형 교육 프로그램 기획·운영 PM, 회원 DB 구축·홈페이지 개편 기획</li>
-            </ul>
-            <div class="tl-tags"><span>교육기획</span><span>운영 PM</span><span>DB 구축</span></div>
+            <ul class="tl-list"><li>맞춤형 교육 프로그램 기획·운영 PM, 회원 DB 구축 및 홈페이지 개편 기획</li></ul>
+            
           </div>
         </li>
 
@@ -972,10 +768,8 @@ img,svg{display:block;max-width:100%}
           <div class="tl-body">
             <h3><span class="co">㈜현대모비스</span><span class="role">글로벌HRD전략팀</span></h3>
             <p class="tl-dept">자동차부품 제조사 · 사내교육운영</p>
-            <ul class="tl-list">
-              <li>사내 스마트러닝·LMS 운영, 이벤트·사이트 운영과 월간 소식지 기획</li>
-            </ul>
-            <div class="tl-tags"><span>LMS 운영</span><span>교육운영</span></div>
+            <ul class="tl-list"><li>사내 스마트러닝 및 LMS 운영, 교육 콘텐츠 기획</li></ul>
+            
           </div>
         </li>
       </ol>
@@ -1008,13 +802,7 @@ img,svg{display:block;max-width:100%}
 <!-- ================= PROJECTS ================= -->
   <section class="sec" id="projects">
     <div class="container">
-      <div class="sec-head" data-reveal>
-        <p class="eyebrow">Projects</p>
-        <h2><em>화면·데이터 명세</em>에서 결제·권한 정책까지</h2>
-        <p class="sec-desc">
-          명세와 정책 설계 사례를 앞에 배치했습니다. 카드를 선택하면 <b>문제·근거 → 내가 한 일 → 판단(대안 비교) → 결과</b> 순서로 확인할 수 있습니다.
-        </p>
-      </div>
+      <div class="sec-head" data-reveal><p class="eyebrow">Projects</p><h2>주요 <em>기획 사례</em></h2><p class="sec-desc">문제 인식부터 기획 역할과 결과까지, 실제 경험을 소개합니다.</p></div>
 
       <div class="proj-top" data-reveal>
         <div class="filters" role="group" aria-label="회사별 프로젝트 필터">
@@ -1028,202 +816,21 @@ img,svg{display:block;max-width:100%}
       </div>
 
       <div class="proj-grid" id="projGrid">
-        <article class="pcard" data-reveal data-co="woongjin" data-co-label="㈜웅진씽크빅" data-date="2026.06 – 2026.10">
-          <button class="pcard-hit" type="button" aria-label="KRS 화상관리 자세히 보기"></button>
-          <div class="pcard-inner">
-            <span class="pc-field is-pay">통합 명세</span>
-            <p class="pc-meta"><span class="pc-co">㈜웅진씽크빅</span><i class="dot" aria-hidden="true"></i><span class="pc-date">2026.06 – 2026.10</span></p>
-            <h3 class="pc-title">KRS 화상관리</h3>
-            <p class="pc-sum">지면 교재 중심 조직에 화상 수업을 연계하는 계정·배정·진입 흐름과 검증 항목 설계</p>
-            <div class="pc-kpi pc-kpi--hero"><span><b>142명</b><em>첫 수업 참여</em></span><span><b>0건</b><em>오픈 첫날 VOC</em></span></div>
-            <span class="pc-more">자세히 보기
+        <article class="pcard" data-reveal data-co="woongjin" data-co-label="㈜웅진씽크빅" data-date="2026.10 – 2026.12"><button class="pcard-hit" type="button" aria-label="ThinkMeet 통합 화상 학습 플랫폼 구축 자세히 보기"></button><div class="pcard-inner"><p class="pc-meta"><span class="pc-co">㈜웅진씽크빅</span><i class="dot" aria-hidden="true"></i><span class="pc-date">2026.10 – 2026.12</span></p><h3 class="pc-title">ThinkMeet 통합 화상 학습 플랫폼 구축</h3><p class="pc-sum">7개 화상 서비스 통합 및 실시간 학습 지도 환경 설계</p><p class="pc-kpi">서비스 통합 · 정책 설계 · AI 프로토타이핑</p><span class="pc-more">자세히 보기
               <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-            </span>
-          </div>
-          <div class="pc-detail">
-            <div class="pd-block">
-              <h4>문제 · 근거</h4>
-              <p>지면 교재 중심 조직이라 교사 계정을 구분할 기준과 수업 배정 주체가 없었고, 화상·LMS·입회·배정 방식이 기존 서비스와 모두 달라 그대로 적용할 수 없었습니다.</p>
-            </div>
-            <div class="pd-block">
-              <h4>내가 한 일</h4>
-              <ul>
-                  <li>교사 식별 기준(<b>사번·휴대폰번호·생년월일</b>)과 LMS 전달 파라미터, 로그인 일치 검증 항목 정의</li>
-                  <li>교사·학생 진입 흐름과 수업 화면 단순화, 오픈 전 테스트 시나리오·검증 항목 정리</li>
-                  <li>오픈 전일 <b>스케줄 설정 오류 사전 정정</b>으로 첫 수업 142명 참여 지원</li>
-                  <li>오픈 초기 모니터링·이슈 대응 체계 수립, 남은 이슈는 원인별로 정리해 사업부 이관</li>
-              </ul>
-            </div>
-            <div class="pd-block pd-block--decide">
-              <h4>판단 · 대안 비교</h4>
-              <p>단일 로그인 통합(A) 대신 기존 LMS를 새 창으로 호출해 파라미터로 식별하는 안(B)을 선택했습니다. 지면 조직의 운영 방식을 바꾸지 않고 오픈 일정을 지킬 수 있었습니다.</p>
-            </div>
-            <div class="pd-block pd-result">
-              <h4>결과</h4>
-              <p>10월 1일 첫 수업 142명 참여를 지원하고 오픈 첫날 VOC 0건으로 초기 안정화에 기여했습니다. 남은 이슈는 원인별로 정리해 사업부에 이관했습니다.</p>
-            </div>
-            <p class="pd-note">입회 661건은 2026.09.30 기준(미래 639·교문 22)입니다. 주 1회·1:1·15분 수업 모델.</p>
-          </div>
-        </article>
-        <article class="pcard" data-reveal data-co="woongjin" data-co-label="㈜웅진씽크빅" data-date="2026.04 – 2026.07">
-          <button class="pcard-hit" type="button" aria-label="스마트올 키즈 「똑똑수업」 신규 기획 자세히 보기"></button>
-          <div class="pcard-inner">
-            <span class="pc-field">신규 구축</span>
-            <p class="pc-meta"><span class="pc-co">㈜웅진씽크빅</span><i class="dot" aria-hidden="true"></i><span class="pc-date">2026.04 – 2026.07</span></p>
-            <h3 class="pc-title">스마트올 키즈 「똑똑수업」 신규 기획</h3>
-            <p class="pc-sum">4~6세 1:1 화상 학습 코칭 — 아이 눈높이 화면과 판서 권한 정책</p>
-            <p class="pc-kpi">기획 3개월 만에 오픈 · 운영 이관까지</p>
-            <span class="pc-more">자세히 보기
+            </span></div><div class="pc-detail"><div class="pd-block"><h4>추진 배경</h4><p>기존 7개 화상 서비스의 통합 및 외부 솔루션 내재화를 통한 수업 안정성 확보가 필요했음. 기존 화상 수업의 실시간 콘텐츠 지도 한계를 개선하고, 지역과 디바이스 제약 없이 학습관리를 제공하고자 함.</p></div><div class="pd-block"><h4>기획 목표</h4><p>미러링·원격제어 기반의 실시간 학습 지도 환경 구축 및 개인 디바이스를 활용한 비대면 학습관리 확대.</p></div><div class="pd-block"><h4>주요 기획 역할</h4><ul><li>기존 7개 화상 서비스의 기능 비교 및 통합 서비스 이용 프로세스 설계</li><li>기존 서비스의 정책 공백과 반복적으로 발생한 VOC를 기반으로 신규 플랫폼의 정책 결정 사항 도출</li><li>Claude를 활용한 이미지 목업 및 인터랙티브 프로토타입 제작으로 사업부의 서비스 이해 및 정책 검토 지원</li></ul></div><div class="pd-block"><h4>기획 성과</h4><p>사업 방향을 구체적인 서비스 이용 흐름으로 구조화하고, 프로토타입과 정책 결정 질문 목록을 제공하여 사업부의 의사결정 기반 마련.</p></div></div></article>
+<article class="pcard" data-reveal data-co="woongjin" data-co-label="㈜웅진씽크빅" data-date="2025.12 – 2026.12"><button class="pcard-hit" type="button" aria-label="화상 서비스 운영 및 개선 기획 자세히 보기"></button><div class="pcard-inner"><p class="pc-meta"><span class="pc-co">㈜웅진씽크빅</span><i class="dot" aria-hidden="true"></i><span class="pc-date">2025.12 – 2026.12</span></p><h3 class="pc-title">화상 서비스 운영 및 개선 기획</h3><p class="pc-sum">신규 기능 기획, AI 운영 가이드 구축 및 콘텐츠 웹 전환 총괄</p><p class="pc-kpi">운영 개선 · AI 활용 · 프로젝트 관리</p><span class="pc-more">자세히 보기
               <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-            </span>
-          </div>
-          <div class="pc-detail">
-            <div class="pd-block">
-              <h4>문제 · 근거</h4>
-              <p>출시 일정과 개발 완료 시점은 이미 정해져 있었고, 상담용 화상은 4~6세 1:1 코칭에 맞지 않는 화면·권한 구조였습니다. 기존 기능과의 차이를 정리한 문서도 거의 없었습니다.</p>
-            </div>
-            <div class="pd-block">
-              <h4>내가 한 일</h4>
-              <ul>
-                  <li>서비스 방식·입회 정책·화상 솔루션 활용까지 문서 구조를 다시 세워 요구사항을 개발 단위로 정리</li>
-                  <li>학생·교사 화면 분리와 <b>판서 권한 정책</b> 설계</li>
-                  <li>아이 눈높이 흐름(<b>자동 진행·자동 종료·자동 복귀</b>) 제안</li>
-                  <li>기존 화상 기능과의 비교 자료로 범위를 합의하고, 운영 이관용 콘텐츠 업로드 가이드 작성</li>
-              </ul>
-            </div>
-            <div class="pd-block pd-block--decide">
-              <h4>판단 · 대안 비교</h4>
-              <p>기능을 줄이는 안(A) 대신 순서를 정하는 안(B)을 선택했습니다. 아이가 조작하지 않아도 수업이 자동 진행·종료되어야 이탈을 줄일 수 있다고 봤습니다.</p>
-            </div>
-            <div class="pd-block pd-result">
-              <h4>결과</h4>
-              <p>기획 시작 3개월 만에 실제 회원 대상으로 오픈했고, 첫 수업 모니터링에서 주요 이슈 없이 운영을 시작해 사업부로 이관했습니다.</p>
-            </div>
-            <p class="pd-note">패드·교사·관리자 화면 설계는 단독 담당, 서비스 정책·프로세스는 파트장과 함께 정했습니다.</p>
-          </div>
-        </article>
-        <article class="pcard" data-reveal data-co="connec" data-co-label="㈜커넥" data-date="2021.03 – 2023.10">
-          <button class="pcard-hit" type="button" aria-label="주유소결제시스템 · PG 수기결제 앱 자세히 보기"></button>
-          <div class="pcard-inner">
-            <span class="pc-field is-pay">결제 상태 전이</span>
-            <p class="pc-meta"><span class="pc-co">㈜커넥</span><i class="dot" aria-hidden="true"></i><span class="pc-date">2021.03 – 2023.10</span></p>
-            <h3 class="pc-title">주유소결제시스템 · PG 수기결제 앱</h3>
-            <p class="pc-sum">매장 주유 결제와 수기결제 — 관리자·사용자 기능 분리와 승인·취소·실패 상태 정의</p>
-            <p class="pc-kpi">결제 화면설계서 작성 · 관리자/사용자 기능 분리</p>
-            <span class="pc-more">자세히 보기
+            </span></div><div class="pc-detail"><div class="pd-block"><h4>업무 개요</h4><p>화상 서비스 7종의 상시 운영 및 신규 기능 기획, 운영 정책 관리, 장애 대응, 정기 배포·검수 수행.</p></div><div class="pd-block"><h4>01. 라이브올 수업 이용 채널 확대</h4><p>웹 기반 라이브올 수업을 기존 웅진 회원의 학습용 패드에서도 이용할 수 있도록 주문 단계의 보유 패드 확인 및 멤버십 선택 프로세스를 설계하고 출시함.</p></div><div class="pd-block"><h4>02. AI 기반 투게더 운영 가이드 구축</h4><p>야간 수업 중 즉각적인 기술 지원이 어려운 운영 환경을 개선하고자 AI를 활용해 3년간의 현장 문의 및 VOC를 분석함. 유형별 분류, 해결 방법 중심의 Q&A 구조, 원인·출처 및 업데이트 확인 기능을 설계하고 AI를 활용해 웹 기반 운영 가이드를 제작함.</p></div><div class="pd-block"><h4>03. 노후 콘텐츠 웹 전환 프로젝트 총괄</h4><p>기존 산정 목차 24개를 실제 콘텐츠와 대조·검증하여 누락된 144개 목차를 식별하고, 전체 168개로 전환 범위를 재정립함. 일정 관리, 개발 검수, 콘텐츠 검수 요청 및 배포까지 전 과정을 총괄하여 콘텐츠 168개 웹 전환 및 중복 활용 구간을 포함한 총 192차시의 서비스 적용을 완료함.</p></div></div></article>
+<article class="pcard" data-reveal data-co="woongjin" data-co-label="㈜웅진씽크빅" data-date="2026.06 – 2026.10"><button class="pcard-hit" type="button" aria-label="KRS 화상관리 서비스 구축 자세히 보기"></button><div class="pcard-inner"><p class="pc-meta"><span class="pc-co">㈜웅진씽크빅</span><i class="dot" aria-hidden="true"></i><span class="pc-date">2026.06 – 2026.10</span></p><h3 class="pc-title">KRS 화상관리 서비스 구축</h3><p class="pc-sum">학습관리 시스템 연계를 통한 독서교육 특화 1:1 화상 코칭 환경 구축</p><p class="pc-kpi">시스템 연계 · 권한 설계 · 서비스 구축</p><span class="pc-more">자세히 보기
               <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-            </span>
-          </div>
-          <div class="pc-detail">
-            <div class="pd-block">
-              <h4>문제 · 근거</h4>
-              <p>관리자·사용자 기능이 문서로 정리돼 있지 않아 개발과 영업이 각자 다르게 이해했습니다. 주유 현장에서 결제가 어디서 시작·취소되는지, 실패 시 무엇을 보여주고 누가 처리하는지도 정해져 있지 않았습니다.</p>
-            </div>
-            <div class="pd-block">
-              <h4>내가 한 일</h4>
-              <ul>
-                  <li>주유소결제시스템 관리자·사용자 기능 정의, <b>주유 결제 흐름·화면 설계</b>, 화면설계서 작성·협력사 협의</li>
-                  <li>수기결제 앱 관리자·사용자 기능을 분리해 정의하고 <b>결제 화면설계서 작성 및 개발 협의</b></li>
-                  <li>승인·취소·실패 등 <b>상태별 노출 정보와 처리 주체</b>를 정책으로 정리</li>
-                  <li>PG(전자지급결제대행)사 환경에 맞춰 <b>승인 요청·응답, 취소, 실패 재처리 흐름</b>과 연동 조건 정의</li>
-              </ul>
-            </div>
-            <div class="pd-block pd-block--decide">
-              <h4>판단 · 대안 비교</h4>
-              <p>기능을 화면 단위로 나열하는 안(A) 대신 결제 요청→승인→취소 업무 흐름 단위로 묶는 안(B)을 선택했습니다. 매장 요구와 개발 조건을 한 문서에서 확인할 수 있었습니다.</p>
-            </div>
-            <div class="pd-block pd-result">
-              <h4>결과</h4>
-              <p>두 서비스의 기능과 화면을 문서로 확정해 개발·영업이 같은 기준으로 논의하게 했고, 이후 화상·커머스 서비스의 결제·접근 정책 설계 기준이 되었습니다.</p>
-            </div>
-            <p class="pd-note">㈜커넥은 PG(전자지급결제대행)사로, 정산 규칙과 가맹점 심사는 직접 수행하지 않았습니다.</p>
-
-          <div class="pd-block pd-out">
-                        <h4>주요 화면 · 산출물</h4>
-                        <div class="pd-gallery">
-                      <button class="shot shot--wide" type="button" data-shot data-full="../v2/images/cn-01-pg-sb.png" data-alt="PG 수기결제 앱 — 화면설계서 24장">
-                        <img src="../v2/images/cn-01-pg-sb.png" alt="PG 수기결제 앱 — 화면설계서 24장" width="2456" height="1113" loading="lazy" decoding="async">
-                      </button>
-                      <button class="shot shot--wide" type="button" data-shot data-full="../v2/images/cn-02-fuel-sb.png" data-alt="주유소결제시스템 — 화면설계서 40장">
-                        <img src="../v2/images/cn-02-fuel-sb.png" alt="주유소결제시스템 — 화면설계서 40장" width="2344" height="1048" loading="lazy" decoding="async">
-                      </button>
-                        </div>
-                      </div>
-          </div>
-        </article>
-        <article class="pcard" data-reveal data-co="woongjin" data-co-label="㈜웅진씽크빅" data-date="2025.12 – 2026.11">
-          <button class="pcard-hit" type="button" aria-label="화상 플랫폼 상시 운영 · 라이브올 클래스 오픈 검증 자세히 보기"></button>
-          <div class="pcard-inner">
-            <span class="pc-field">운영 · 검증</span>
-            <p class="pc-meta"><span class="pc-co">㈜웅진씽크빅</span><i class="dot" aria-hidden="true"></i><span class="pc-date">2025.12 – 2026.11</span></p>
-            <h3 class="pc-title">화상 플랫폼 상시 운영 · 라이브올 클래스 오픈 검증</h3>
-            <p class="pc-sum">화상 서비스 상시 운영과 VOC 유형화, 라이브올 클래스 입회~결제·취소 검증</p>
-            <p class="pc-kpi">Jira 이슈 147건 → 가이드라인·정책 420건 · 결제 오류 사전 조치</p>
-            <span class="pc-more">자세히 보기
+            </span></div><div class="pc-detail"><div class="pd-block"><h4>추진 배경</h4><p>북클럽 신규 독서교육 서비스 KRS(Korea Reading System) 출시에 따라, 단순한 도서 제공을 넘어 올바른 독서 방법과 내용 이해도를 지도할 수 있는 학습관리 환경이 필요했음.</p></div><div class="pd-block"><h4>기획 목표</h4><p>기존 화상 서비스와 KRS 학습관리 시스템을 연계하여 독서교육에 적합한 1:1 화상 코칭 환경 구축.</p></div><div class="pd-block"><h4>주요 기획 역할</h4><ul><li>KRS와 기존 화상 서비스 간 학생·교사 식별 및 데이터 연동 기준 설계</li><li>화상 교사가 별도 로그인 없이 학생의 학습 정보를 확인할 수 있도록 LMS 접근 권한 및 연동 프로세스 설계</li><li>수업 배정 및 교사·학생별 수업 진입 프로세스 설계</li><li>교사 중심의 도서 이미지 공유 기능을 기반으로 수업 화면을 간소화하고, 1:1 수업을 보장하기 위한 추가 학생 입장 제한 기능 설계</li><li>사업부·개발팀 간 요구사항 조율, 일정 관리 및 테스트·배포 검증 총괄</li></ul></div><div class="pd-block"><h4>기획 성과</h4><p>기존 화상 서비스의 기능과 인프라를 활용하여 KRS 독서교육 모델에 특화된 1:1 화상관리 서비스를 구축하고 출시 완료.</p></div></div></article>
+<article class="pcard" data-reveal data-co="woongjin" data-co-label="㈜웅진씽크빅" data-date="2026.04 – 2026.07"><button class="pcard-hit" type="button" aria-label="똑똑수업 서비스 구축 자세히 보기"></button><div class="pcard-inner"><p class="pc-meta"><span class="pc-co">㈜웅진씽크빅</span><i class="dot" aria-hidden="true"></i><span class="pc-date">2026.04 – 2026.07</span></p><h3 class="pc-title">똑똑수업 서비스 구축</h3><p class="pc-sum">유선 학습관리와 양방향 드로잉을 결합한 유아 맞춤형 학습 환경 구축</p><p class="pc-kpi">사용자 경험 · 제어 정책 · 프로세스 자동화</p><span class="pc-more">자세히 보기
               <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-            </span>
-          </div>
-          <div class="pc-detail">
-            <div class="pd-block">
-              <h4>문제 · 근거</h4>
-              <p>화상 서비스와 기존 앱의 문의가 원인·담당자 없이 반복되었고, 라이브올 클래스 신규 과목 오픈 전에는 확인 기준도 테스트 데이터도 없었습니다. 회원 수 집계가 조회 조건에 따라 달랐고, 결제 화면의 패드 선택 영역과 실제 수업 진입 조건이 일치하지 않아, 패드 미연동 회원이 수업에 진입하지 못하는 문제가 있었습니다.</p>
-            </div>
-            <div class="pd-block">
-              <h4>내가 한 일</h4>
-              <ul>
-                  <li>문의·장애를 원인별로 분류해 담당 팀 배분 기준을 세우고, <b>현장·사업부 메신저 2년 6개월치·Jira 이슈 147건</b>을 분석해 <b>가이드라인·정책 420건</b>으로 검색형 HTML 운영 가이드 제작</li>
-                  <li>라이브올 클래스 <b>입회~결제·취소 접근 조건 3단계 정의</b>, 테스트케이스 작성 → 검증·스테이징·운영 배포</li>
-                  <li><b>결제·취소 예외 정책</b>을 수립하고, 검증에서 찾은 <b>결제 연동 오류를 오픈 전 조치</b></li>
-                  <li><b>패드 연동 회원 65%</b>(2026.01 사업부 근거)를 확인해 북패드 선택 영역 재노출 결정</li>
-              </ul>
-            </div>
-            <div class="pd-block pd-block--decide">
-              <h4>판단 · 대안 비교</h4>
-              <p>회원 수 집계 기준(최근 1년/전체)에 따라 수치가 달라 화면 계산값이 아니라 <b>어드민 원본 기준</b>으로 확인했습니다. 패드 미연동 회원의 수업 진입 문제가 더 컸기 때문에 결제 화면의 선택 영역을 다시 노출했습니다.</p>
-            </div>
-            <div class="pd-block pd-result">
-              <h4>결과</h4>
-              <p>1월 첫 결제가 정상 처리되었고, 패드 미연동 회원도 수업에 진입할 수 있게 되었습니다. 반복 문의는 유형별로 정리해 같은 답변을 제공하고, 새 문의는 개선 과제로 연결합니다.</p>
-            </div>
-            <p class="pd-note">회원 수는 2026.01 어드민 조회 기준(전체 약 2.5만 명), 패드 연동 비중 65%는 2026.01 사업부 정리 기준입니다.</p>
-          </div>
-        </article>
-        <article class="pcard" data-reveal data-co="eldertree" data-co-label="㈜엘더트리엔" data-date="2025.01 – 2025.03">
-          <button class="pcard-hit" type="button" aria-label="교보다솜케어 홈페이지 · 상담사 시스템 자세히 보기"></button>
-          <div class="pcard-inner">
-            <span class="pc-field">권한 설계</span>
-            <p class="pc-meta"><span class="pc-co">㈜엘더트리엔</span><i class="dot" aria-hidden="true"></i><span class="pc-date">2025.01 – 2025.03</span></p>
-            <h3 class="pc-title">교보다솜케어 홈페이지 · 상담사 시스템</h3>
-            <p class="pc-sum">회원 등급별 케어 구조와 관리자·상담사 권한별 업무 화면 설계</p>
-            <p class="pc-kpi">권한별 화면 분리 · 통합 테스트</p>
-            <span class="pc-more">자세히 보기
+            </span></div><div class="pc-detail"><div class="pd-block"><h4>추진 배경</h4><p>기존 유선 중심의 유아 학습관리는 한글 읽기가 익숙하지 않은 학습자에게 학습 내용을 전달하고 실제 학습 수행 과정을 확인하는 데 한계가 있었음.</p></div><div class="pd-block"><h4>기획 목표</h4><p>기존 유선 학습관리 방식을 유지하면서 양방향 이미지 공유 및 드로잉을 활용한 유아 맞춤형 학습관리 환경 구축.</p></div><div class="pd-block"><h4>주요 기획 역할</h4><ul><li>기존 유선 학습관리와 실시간 이미지 공유를 결합한 수업 프로세스 설계</li><li>교사의 학습 이미지 공유 및 학생의 드로잉 결과를 실시간으로 확인할 수 있는 양방향 학습 기능 설계</li><li>유아의 기기 조작 능력을 고려한 교사 중심의 수업 제어 정책 설계</li><li>학생의 직접 조작을 최소화하기 위한 자동 수업 시작·종료 및 자동 화면 전환 프로세스 설계</li></ul></div><div class="pd-block"><h4>기획 성과</h4><p>기존 유선 학습관리 방식에 실시간 이미지 공유 및 양방향 드로잉 기능을 결합하고, 유아의 기기 조작 부담을 최소화한 교사 중심의 학습관리 서비스를 구축하여 출시 완료.</p></div></div></article>
+<article class="pcard" data-reveal data-co="eldertree" data-co-label="㈜엘더트리엔" data-date="2025.01 – 2025.03"><button class="pcard-hit" type="button" aria-label="교보다솜케어 홈페이지 및 헬스케어 운영 시스템 구축 자세히 보기"></button><div class="pcard-inner"><p class="pc-meta"><span class="pc-co">㈜엘더트리엔</span><i class="dot" aria-hidden="true"></i><span class="pc-date">2025.01 – 2025.03</span></p><h3 class="pc-title">교보다솜케어 홈페이지 및 헬스케어 운영 시스템 구축</h3><p class="pc-sum">기업 제휴형 헬스케어 서비스의 고객 이용 환경 및 상담 업무 시스템 구축</p><p class="pc-kpi">현업 인터뷰 · 요구사항 분석 · 업무 시스템 설계</p><span class="pc-more">자세히 보기
               <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-            </span>
-          </div>
-          <div class="pc-detail">
-            <div class="pd-block">
-              <h4>문제 · 근거</h4>
-              <p>신설 회사로 홈페이지가 없었고, 계열사 고객과 제휴 고객에게 서로 다른 서비스를 제공할 구조가 필요했습니다. 관리자마다 접속 환경과 권한이 달라 업무 범위에 맞는 화면이 필요했습니다.</p>
-            </div>
-            <div class="pd-block">
-              <h4>내가 한 일</h4>
-              <ul>
-                  <li>요구사항 정리와 정보 구조도 설계</li>
-                  <li>회사·등급별 <b>케어 제공 구조</b> 정의</li>
-                  <li>고객 맞춤 건강정보 홈페이지 화면 설계</li>
-                  <li>관리자 <b>권한별 업무 화면</b>·상담사 시스템 화면 설계와 통합 테스트</li>
-              </ul>
-            </div>
-            <div class="pd-block pd-block--decide">
-              <h4>판단 · 대안 비교</h4>
-              <p>화면을 관리자별로 따로 만드는 안(A) 대신 같은 기능을 권한에 따라 다르게 제공하는 안(B)을 선택했습니다. 화면 수를 늘리지 않으면서 중복·누락이 없었습니다.</p>
-            </div>
-            <div class="pd-block pd-result">
-              <h4>결과</h4>
-              <p>홈페이지와 상담사 시스템을 오픈하고, 등급·권한별로 화면을 분리해 운영할 수 있도록 인계했습니다.</p>
-            </div>
-
-          <div class="pd-block pd-out">
+            </span></div><div class="pc-detail"><div class="pd-block"><h4>추진 배경</h4><p>헬스케어 전문 기업 교보다솜케어의 신규 설립에 따라, 제휴 기업 및 기관의 임직원을 대상으로 전문적인 건강관리 서비스를 제공하기 위한 홈페이지와 내부 운영 시스템 구축이 필요했음.</p></div><div class="pd-block"><h4>기획 목표</h4><p>고객의 헬스케어 서비스 이용 환경과 전문 상담사·간호사의 업무를 지원하는 운영 시스템 구축.</p></div><div class="pd-block"><h4>주요 기획 역할</h4><ul><li>기존 상담 시스템의 화면 분석 및 현업 담당자와의 지속적인 인터뷰를 통한 업무 프로세스·요구사항 구체화</li><li>회원가입·로그인, 서비스 안내 및 개인별 서비스 이용 이력 조회 기능 설계</li><li>제휴 기업별 케어 서비스 등급 및 소속 임직원 관리 체계 설계</li><li>건강검진 예약, 제휴 검진기관, 상담 이력 등 헬스케어 운영 및 관리자 기능 설계</li></ul></div><div class="pd-block"><h4>기획 성과</h4><p>현업 담당자와의 긴밀한 협업을 통해 업무 요구사항을 신속하게 구체화하고, 3개월 내 고객용 홈페이지 및 헬스케어 운영 시스템 구축·오픈 완료.</p></div><div class="pd-block pd-out">
                         <h4>주요 화면 · 산출물</h4>
                         <div class="pd-gallery">
                       <button class="shot shot--half" type="button" data-shot data-full="../v2/images/et-01-service.png" data-alt="헬스케어서비스 소개">
@@ -1246,44 +853,10 @@ img,svg{display:block;max-width:100%}
                       </button>
                         </div>
                       </div>
-          </div>
-        </article>
-        <article class="pcard" data-reveal data-co="gurumi" data-co-label="㈜구루미" data-date="2024.06 – 2024.12">
-          <button class="pcard-hit" type="button" aria-label="한화생명 모바일화상상담서비스 고도화 자세히 보기"></button>
-          <div class="pcard-inner">
-            <span class="pc-field">인증 · 예약</span>
-            <p class="pc-meta"><span class="pc-co">㈜구루미</span><i class="dot" aria-hidden="true"></i><span class="pc-date">2024.06 – 2024.12</span></p>
-            <h3 class="pc-title">한화생명 모바일화상상담서비스 고도화</h3>
-            <p class="pc-sum">예약·본인인증·상담 준비 절차를 재구성한 비대면 화상상담 서비스 고도화</p>
-            <p class="pc-kpi">예약상담 · 본인인증 범위 확대 · 상담사 매뉴얼</p>
-            <span class="pc-more">자세히 보기
+          </div></article>
+<article class="pcard" data-reveal data-co="gurumi" data-co-label="㈜구루미" data-date="2024.06 – 2024.12"><button class="pcard-hit" type="button" aria-label="한화생명 모바일 화상상담 서비스 고도화 자세히 보기"></button><div class="pcard-inner"><p class="pc-meta"><span class="pc-co">㈜구루미</span><i class="dot" aria-hidden="true"></i><span class="pc-date">2024.06 – 2024.12</span></p><h3 class="pc-title">한화생명 모바일 화상상담 서비스 고도화</h3><p class="pc-sum">데이터 기반 예약 정책과 대기·본인인증 프로세스 개선</p><p class="pc-kpi">데이터 기반 기획 · 고객 경험 · 운영 정책</p><span class="pc-more">자세히 보기
               <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-            </span>
-          </div>
-          <div class="pc-detail">
-            <div class="pd-block">
-              <h4>문제 · 근거</h4>
-              <p>일반상담은 고객이, 나중상담은 상담사가 오래 기다리는 구조였습니다. 상담 전 본인인증과 화상 환경 준비에 시간이 걸렸고, 여러 업무를 함께 처리할 때 서류 분류가 복잡했습니다.</p>
-            </div>
-            <div class="pd-block">
-              <h4>내가 한 일</h4>
-              <ul>
-                  <li>대기 시간을 <b>예약·인증·상담 준비 단계로 나눠</b> 어디서 멈추는지 확인</li>
-                  <li>기존 서비스 분석·요구사항 정리, 정보 구조도·화면 설계와 <b>예약상담 처리 순서</b> 기획</li>
-                  <li><b>본인인증 범위 확대</b>를 통한 상담 전 준비 절차 간소화</li>
-                  <li>서류 분류·업무 절차 개편, 통합 테스트와 <b>상담사 매뉴얼</b> 작성</li>
-              </ul>
-            </div>
-            <div class="pd-block pd-block--decide">
-              <h4>판단 · 대안 비교</h4>
-              <p>상담사 화면을 업무 유형별로 나누는 안(A) 대신 실제 업무 처리 순서대로 재배치하는 안(B)을 선택했습니다. 화면이 바뀌어도 같은 순서로 업무를 처리할 수 있어 매뉴얼 이관이 수월했습니다.</p>
-            </div>
-            <div class="pd-block pd-result">
-              <h4>결과</h4>
-              <p>예약상담 절차·본인인증 범위·서류 분류 개편안을 화면과 정책으로 반영해, 상담사가 상담 전에 처리하던 업무를 줄이는 방향으로 흐름을 정리했습니다.</p>
-            </div>
-
-          <div class="pd-block pd-out">
+            </span></div><div class="pc-detail"><div class="pd-block"><h4>추진 배경</h4><p>기존 모바일 화상상담 서비스에 대한 긍정적인 고객 반응과 이용 수요를 바탕으로 서비스 고도화를 추진함. 상담 인력 대비 예약 요청 집중, 예약 상담 미이행, 상담 대기 및 본인인증 과정에서 발생하는 고객 불편을 개선할 필요가 있었음.</p></div><div class="pd-block"><h4>기획 목표</h4><p>상담 예약부터 대기·본인인증·상담 연결까지의 이용 흐름을 개선하여 고객 편의성과 상담 운영 효율 향상.</p></div><div class="pd-block"><h4>주요 기획 역할</h4><ul><li>전월 예약 통계를 기반으로 시간대별 예약 가능 인원을 자동 조정하는 예약 정책 설계</li><li>오프라인 예약 경험을 참고하여 상담사 상태 및 예상 대기시간을 제공하는 대기 프로세스 개선</li><li>고령 고객의 신분증 촬영 어려움을 고려한 상담 대기 중 사전 촬영 프로세스 설계</li><li>고객사 요구사항에 따른 본인인증 수단 2종 추가 설계</li></ul></div><div class="pd-block"><h4>기획 성과</h4><p>데이터 기반의 예약 정원 관리, 상담 대기 경험 개선 및 본인인증 프로세스 고도화를 통해 고객 편의성과 상담 운영 효율을 고려한 서비스 구축 및 출시 완료.</p></div><div class="pd-block pd-out">
                         <h4>주요 화면 · 산출물</h4>
                         <div class="pd-gallery">
                       <button class="shot shot--tall" type="button" data-shot data-full="../v2/images/hw-01-reserve.png" data-alt="예약신청 (모바일)">
@@ -1309,81 +882,10 @@ img,svg{display:block;max-width:100%}
                       </button>
                         </div>
                       </div>
-          </div>
-        </article>
-        <article class="pcard" data-reveal data-co="woongjin" data-co-label="㈜웅진씽크빅" data-date="2026.10 – 진행 중">
-          <button class="pcard-hit" type="button" aria-label="차세대 전사 화상 통합 「ThinkMeet」 자세히 보기"></button>
-          <div class="pcard-inner">
-            <span class="pc-field">플랫폼 전략</span>
-            <p class="pc-meta"><span class="pc-co">㈜웅진씽크빅</span><i class="dot" aria-hidden="true"></i><span class="pc-date">2026.10 – 진행 중</span></p>
-            <h3 class="pc-title">차세대 전사 화상 통합 「ThinkMeet」</h3>
-            <p class="pc-sum">여러 화상 서비스를 하나의 앱으로 — 공통 기준과 수업 전체 흐름 설계</p>
-            <p class="pc-kpi">진행 중 · 설계 단계 (2026.11 기준)</p>
-            <span class="pc-more">자세히 보기
+          </div></article>
+<article class="pcard" data-reveal data-co="gurumi" data-co-label="㈜구루미" data-date="2024.01 – 2024.06"><button class="pcard-hit" type="button" aria-label="LG AI연구원 SaaS형 LMS 구축 및 내재화 자세히 보기"></button><div class="pcard-inner"><p class="pc-meta"><span class="pc-co">㈜구루미</span><i class="dot" aria-hidden="true"></i><span class="pc-date">2024.01 – 2024.06</span></p><h3 class="pc-title">LG AI연구원 SaaS형 LMS 구축 및 내재화</h3><p class="pc-sum">교육 사업별 맞춤형 학습 환경을 구성할 수 있는 통합 플랫폼 구축</p><p class="pc-kpi">플랫폼 설계 · 기능 표준화 · 서비스 확장성</p><span class="pc-more">자세히 보기
               <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-            </span>
-          </div>
-          <div class="pc-detail">
-            <div class="pd-block">
-              <h4>문제 · 근거</h4>
-              <p>화상 서비스가 각자 다른 계정·접속 경로·화상 방식으로 운영되어 전체 구조를 파악하기 어려웠습니다. 과목 전환 시 화상 끊김, 다과목 학생 처리, 별도 학습계획 앱을 수업 흐름에 연계하는 방법도 정해지지 않았습니다.</p>
-            </div>
-            <div class="pd-block">
-              <h4>내가 한 일</h4>
-              <ul>
-                  <li>서비스별 기능·화상 방식·접속 경로(웹·앱·북패드)를 한 장으로 정리해 <b>공통 기준</b> 정의</li>
-                  <li>수업 전체 흐름(수업방 생성→입장→과목 선택→학습계획→종료) 설계</li>
-                  <li>과목 전환·다과목 처리 정책을 정하고 <b>목업과 테스트 케이스로 시각화</b></li>
-                  <li>녹화·참관 관리 주체를 <b>대안 비교표</b>로 정리해 결정 회의에 상정</li>
-              </ul>
-            </div>
-            <div class="pd-block pd-block--decide">
-              <h4>판단 · 대안 비교</h4>
-              <p>새 앱에 모든 기능을 한 번에 넣는 안(A) 대신 공통 기준을 먼저 정하고 단계적으로 이관하는 안(B)을 선택했습니다. 서비스가 늘어난 뒤 통합하면 비용과 리스크가 가장 커지기 때문입니다.</p>
-            </div>
-            <div class="pd-block pd-result">
-              <h4>결과</h4>
-              <p>2026년 11월 기준 공통 기준과 수업 흐름·화면 설계까지 진행했고, 확정 전 흐름은 목업과 테스트 케이스로 공유해 사업부 의사결정을 앞당기고 개발 선행 작업을 지원했습니다. 오픈 일정은 확정되지 않았습니다.</p>
-            </div>
-            <p class="pd-note">설계 문서와 화면은 사내 자료로 외부에 공유하지 않습니다.</p>
-          </div>
-        </article>
-        <article class="pcard" data-reveal data-co="gurumi" data-co-label="㈜구루미" data-date="2024.01 – 2024.06">
-          <button class="pcard-hit" type="button" aria-label="LG AI연구원 LMS 구축 자세히 보기"></button>
-          <div class="pcard-inner">
-            <span class="pc-field">구축</span>
-            <p class="pc-meta"><span class="pc-co">㈜구루미</span><i class="dot" aria-hidden="true"></i><span class="pc-date">2024.01 – 2024.06</span></p>
-            <h3 class="pc-title">LG AI연구원 LMS 구축</h3>
-            <p class="pc-sum">청년·임직원·그룹사 교육을 하나의 LMS로 — 수료 판정 기준 정리</p>
-            <p class="pc-kpi">솔루션 선정 · 수료 판정 규칙 · 운영 매뉴얼</p>
-            <span class="pc-more">자세히 보기
-              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-            </span>
-          </div>
-          <div class="pc-detail">
-            <div class="pd-block">
-              <h4>문제 · 근거</h4>
-              <p>청년·임직원·그룹사 교육이 따로 관리되고 있었습니다. 강의 영상·과제·산출물을 모아 둘 곳이 없었고, 여러 조건에 맞춰 수료 여부를 판단할 기준도 없었습니다.</p>
-            </div>
-            <div class="pd-block">
-              <h4>내가 한 일</h4>
-              <ul>
-                  <li>SaaS LMS <b>솔루션 선정과 도입 요구사항 정리</b></li>
-                  <li>자료 보관·<b>열람 권한 정책</b>(백업·열람 권한·해시태그) 설계</li>
-                  <li>개인별 수료 조건과 <b>로그 기준 수료 판정</b> 방식 정리</li>
-                  <li>정보 구조도·화면 설계, 통합 테스트, <b>운영 매뉴얼</b> 작성</li>
-              </ul>
-            </div>
-            <div class="pd-block pd-block--decide">
-              <h4>판단 · 대안 비교</h4>
-              <p>수료를 담당자 판단(A)으로 두는 대신 조건·로그 기반 판정(B)을 선택했습니다. 대상별 규칙이 달라도 같은 기준으로 확인할 수 있어 운영 이관이 가능했습니다.</p>
-            </div>
-            <div class="pd-block pd-result">
-              <h4>결과</h4>
-              <p>세 대상의 학습 환경을 하나의 LMS로 통합하고, 개인별 수료 조건과 로그 기준으로 수료 판정 기준을 수립해 운영 매뉴얼과 함께 인계했습니다.</p>
-            </div>
-
-          <div class="pd-block pd-out">
+            </span></div><div class="pc-detail"><div class="pd-block"><h4>추진 배경</h4><p>기존 LG Aimers는 LG CNS에서 제공하는 LMS를 이용하고 있어 지속적인 솔루션 이용 비용이 발생하고 있었음. 외부 시스템 의존도를 낮추고 다양한 교육 사업을 효율적으로 운영하기 위한 LMS 내재화 및 통합 플랫폼 구축이 필요했음.</p></div><div class="pd-block"><h4>기획 목표</h4><p>외부 LMS 내재화 및 관리자 설정을 통해 교육 사업별 맞춤형 학습 환경을 구성할 수 있는 SaaS형 플랫폼 구축.</p></div><div class="pd-block"><h4>주요 기획 역할</h4><ul><li>기존 LG Aimers LMS 분석을 통한 공통 기능 및 교육 사업별 개별 설정 영역 정의</li><li>로고·색상·메뉴 및 제공 기능을 설정할 수 있는 교육 사이트 구성 기능 설계</li><li>교육 대상별 회원 관리 및 접근 권한 정책 설계</li><li>커리큘럼, 선행학습 조건, 학습 진도 및 수료 기준 설정 기능 설계</li></ul></div><div class="pd-block"><h4>기획 성과</h4><p>외부 LMS 내재화 및 별도의 시스템 구축 없이 교육 사업별 맞춤형 학습 환경을 구성할 수 있는 SaaS형 LMS 구축·오픈 완료.</p></div><div class="pd-block pd-out">
                         <h4>주요 화면 · 산출물</h4>
                         <div class="pd-gallery">
                       <button class="shot shot--wide" type="button" data-shot data-full="../v2/images/lms-01-workspace.png" data-alt="워크스페이스 관리">
@@ -1400,44 +902,24 @@ img,svg{display:block;max-width:100%}
                       </button>
                         </div>
                       </div>
-          </div>
-        </article>
-        <article class="pcard" data-reveal data-co="connec" data-co-label="㈜커넥" data-date="2021.03 – 2023.10">
-          <button class="pcard-hit" type="button" aria-label="스마트병원정보시스템 · 온라인 와인 플랫폼 자세히 보기"></button>
-          <div class="pcard-inner">
-            <span class="pc-field">사업기획</span>
-            <p class="pc-meta"><span class="pc-co">㈜커넥</span><i class="dot" aria-hidden="true"></i><span class="pc-date">2021.03 – 2023.10</span></p>
-            <h3 class="pc-title">스마트병원정보시스템 · 온라인 와인 플랫폼</h3>
-            <p class="pc-sum">결제 솔루션사 신사업 — 사업 구조·인허가·제안서</p>
-            <p class="pc-kpi">사업계획서·제안서 · 인허가 요건 정리</p>
-            <span class="pc-more">자세히 보기
+          </div></article>
+<article class="pcard" data-reveal data-co="connec" data-co-label="㈜커넥" data-date="2021.03 – 2023.10"><button class="pcard-hit" type="button" aria-label="PG 수기결제 앱 및 주유소 결제 시스템 구축 자세히 보기"></button><div class="pcard-inner"><p class="pc-meta"><span class="pc-co">㈜커넥</span><i class="dot" aria-hidden="true"></i><span class="pc-date">2021.03 – 2023.10</span></p><h3 class="pc-title">PG 수기결제 앱 및 주유소 결제 시스템 구축</h3><p class="pc-sum">결제 방식 다각화 및 업종 특화 결제 서비스 구축</p><p class="pc-kpi">결제 프로세스 · 예외 처리 · 기능 설계</p><span class="pc-more">자세히 보기
               <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-            </span>
-          </div>
-          <div class="pc-detail">
-            <div class="pd-block">
-              <h4>문제 · 근거</h4>
-              <p>결제 솔루션 회사에서 신사업 과제를 함께 담당했습니다. 서비스 구조 정의와 사업계획, 인허가 검토가 동시에 필요했습니다.</p>
-            </div>
-            <div class="pd-block">
-              <h4>내가 한 일</h4>
-              <ul>
-                  <li>스마트병원정보시스템·온라인 와인 플랫폼 <b>사업기획</b>과 프로젝트 분석·설계</li>
-                  <li>관련 <b>인허가 자료</b> 준비와 진행</li>
-                  <li>협력사 관리와 프로젝트 일정 조율</li>
-                  <li>회사·서비스 소개서와 <b>영업·사업 제안서</b> 작성</li>
-              </ul>
-            </div>
-            <div class="pd-block pd-block--decide">
-              <h4>판단 · 대안 비교</h4>
-              <p>기능을 먼저 정하고 인허가를 나중에 확인하는 안(A) 대신 인허가 요건을 먼저 확인하고 범위를 정하는 안(B)을 선택했습니다. 요건을 먼저 봐 범위를 조정하는 편이 개발 범위가 확대되지 않았습니다.</p>
-            </div>
-            <div class="pd-block pd-result">
-              <h4>결과</h4>
-              <p>사업 구조와 인허가 요건을 사업계획서·제안서로 정리하고, 협력사와 일정을 맞춰 프로젝트를 진행했습니다.</p>
-            </div>
-
-          <div class="pd-block pd-out">
+            </span></div><div class="pc-detail"><div class="pd-block"><h4>추진 배경</h4><p>기존 카드결제 중심의 서비스를 넘어 다양한 결제 방식을 제공하고, 결제 매출 비중이 높은 주유소 업종을 대상으로 신규 고객사를 확대하고자 함.</p></div><div class="pd-block"><h4>기획 목표</h4><p>결제 방식 다각화 및 주유소 업종에 특화된 결제 환경 구축.</p></div><div class="pd-block"><h4>주요 기획 역할</h4><ul><li>수기결제 앱의 사용자 및 관리자 기능 설계</li><li>결제 승인·취소·실패 등 결제 프로세스 및 예외 정책 정의</li><li>주유소 업종에 특화된 결제 시스템 기획</li><li>화면 설계 및 통합 테스트, 서비스 출시</li></ul></div><div class="pd-block pd-out">
+                        <h4>주요 화면 · 산출물</h4>
+                        <div class="pd-gallery">
+                      <button class="shot shot--wide" type="button" data-shot data-full="../v2/images/cn-01-pg-sb.png" data-alt="PG 수기결제 앱 — 화면설계서 24장">
+                        <img src="../v2/images/cn-01-pg-sb.png" alt="PG 수기결제 앱 — 화면설계서 24장" width="2456" height="1113" loading="lazy" decoding="async">
+                      </button>
+                      <button class="shot shot--wide" type="button" data-shot data-full="../v2/images/cn-02-fuel-sb.png" data-alt="주유소결제시스템 — 화면설계서 40장">
+                        <img src="../v2/images/cn-02-fuel-sb.png" alt="주유소결제시스템 — 화면설계서 40장" width="2344" height="1048" loading="lazy" decoding="async">
+                      </button>
+                        </div>
+                      </div>
+          </div></article>
+<article class="pcard" data-reveal data-co="connec" data-co-label="㈜커넥" data-date="2021.03 – 2023.10"><button class="pcard-hit" type="button" aria-label="신규 사업 발굴 및 서비스 기획 자세히 보기"></button><div class="pcard-inner"><p class="pc-meta"><span class="pc-co">㈜커넥</span><i class="dot" aria-hidden="true"></i><span class="pc-date">2021.03 – 2023.10</span></p><h3 class="pc-title">신규 사업 발굴 및 서비스 기획</h3><p class="pc-sum">스마트병원정보시스템 및 온라인 와인 플랫폼 신규 사업 기획</p><p class="pc-kpi">사업 모델 · 시장 기회 발굴 · 신규 서비스 기획</p><span class="pc-more">자세히 보기
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </span></div><div class="pc-detail"><div class="pd-block"><h4>01. 스마트병원정보시스템</h4><p>신규 가맹점 확보를 위해 병원 이용 프로세스와 PG 결제 서비스를 결합한 신규 사업 모델 기획. RFID 기반 환자 방문 인식 및 자동 접수부터 진료 종료 후 등록된 카드로 자동결제되는 병원 이용 프로세스 설계.</p></div><div class="pd-block"><h4>02. 온라인 와인 플랫폼</h4><p>와인 시장의 성장과 소비자의 정보 탐색 및 구매 채널 부족에 주목하여 신규 사업 기획. 와인 정보 탐색부터 구매까지 연결하는 온라인 플랫폼 기획 및 구축.</p></div><div class="pd-block"><h4>진행 결과</h4><p>두 서비스 모두 정식 출시로 이어지지 않음.</p></div><div class="pd-block pd-out">
                         <h4>주요 화면 · 산출물</h4>
                         <div class="pd-gallery">
                       <button class="shot shot--wide" type="button" data-shot data-full="../v2/images/cn-03-hospital.png" data-alt="스마트병원정보시스템 — 화면설계서">
@@ -1448,8 +930,15 @@ img,svg{display:block;max-width:100%}
                       </button>
                         </div>
                       </div>
-          </div>
-        </article>
+          </div></article>
+        
+        
+        
+        
+        
+        
+        
+        
       </div>
 
       <p class="proj-note" data-reveal>
@@ -1462,10 +951,8 @@ img,svg{display:block;max-width:100%}
   <section class="contact" id="contact">
     <div class="container contact-inner">
       <p class="eyebrow" data-reveal>Contact</p>
-      <h2 data-reveal>복잡한 서비스 흐름을 구조화하고,<br>실행 가능한 기준으로 만드는 기획자 양한울입니다.</h2>
-      <p class="contact-lead" data-reveal>
-        사용자·운영·유관 부서가 함께 움직이는 웹·앱 서비스에서 일관된 정책과 명확한 업무 흐름을 설계하겠습니다.
-      </p>
+      <h2 data-reveal>문제 해결에서 멈추지 않고,<br>다음 개선으로 연결합니다.</h2>
+      <p class="contact-lead" data-reveal>서비스 구축과 출시를 넘어, 운영 과정에서 얻은 데이터와 사용자 피드백을 다음 기획에 반영하는 서비스 기획자 양한울입니다.</p>
 
       <div class="contact-grid">
         <a class="contact-link" href="mailto:yhnr_00@naver.com" data-reveal>
@@ -1482,9 +969,7 @@ img,svg{display:block;max-width:100%}
         </a>
       </div>
 
-      <p class="contact-foot" data-reveal>
-        서비스 기획 경력 5년+, 교육 기획·운영 포함 총 경력 9년+입니다. 현재는 <b>㈜웅진씽크빅 서비스기획팀</b>에서 화상 플랫폼을 담당하고 있습니다(2025.07 – 현재).
-      </p>
+      
     </div>
   </section>
 
